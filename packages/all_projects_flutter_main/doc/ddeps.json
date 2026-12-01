@@ -122,7 +122,7 @@
     },
     {
       "name": "asn1lib",
-      "version": "1.6.5",
+      "version": "1.6.9",
       "kind": "transitive",
       "source": "hosted",
       "url": "https://github.com/wstrange/asn1lib",
@@ -162,6 +162,15 @@
       "kind": "direct",
       "source": "hosted",
       "url": "https://github.com/dart-lang/core/tree/main/pkgs/collection",
+      "level": 0,
+      "dependencies": []
+    },
+    {
+      "name": "crypto",
+      "version": "3.0.8",
+      "kind": "transitive",
+      "source": "hosted",
+      "url": "https://github.com/dart-lang/core/tree/main/pkgs/crypto",
       "level": 0,
       "dependencies": []
     },
@@ -356,7 +365,7 @@
     },
     {
       "name": "synchronized",
-      "version": "3.4.2",
+      "version": "3.6.1+1",
       "kind": "direct",
       "source": "hosted",
       "url": "https://github.com/tekartik/synchronized.dart/tree/master/synchronized",
@@ -390,6 +399,16 @@
       "source": "git",
       "url": "https://github.com/tekaly/playlr.git",
       "gitPath": "packages/playlr_audio_assets",
+      "level": 0,
+      "dependencies": []
+    },
+    {
+      "name": "tekartik_app_pb",
+      "version": "0.1.0",
+      "kind": "transitive",
+      "source": "git",
+      "url": "https://github.com/tekartik/app_common_utils.dart",
+      "gitPath": "app_pb",
       "level": 0,
       "dependencies": []
     },
@@ -482,7 +501,7 @@
     },
     {
       "name": "vector_graphics_codec",
-      "version": "1.1.13",
+      "version": "1.2.0",
       "kind": "transitive",
       "source": "hosted",
       "url": "https://github.com/flutter/packages/tree/main/packages/vector_graphics_codec",
@@ -491,7 +510,7 @@
     },
     {
       "name": "vector_math",
-      "version": "2.4.3",
+      "version": "2.4.4",
       "kind": "transitive",
       "source": "hosted",
       "url": "https://github.com/flutter/core-packages/tree/main/packages/vector_math",
@@ -509,7 +528,7 @@
     },
     {
       "name": "vm_service",
-      "version": "15.3.0",
+      "version": "15.4.0",
       "kind": "transitive",
       "source": "hosted",
       "url": "https://github.com/dart-lang/sdk/tree/main/pkg/vm_service",
@@ -518,7 +537,7 @@
     },
     {
       "name": "web",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "kind": "transitive",
       "source": "hosted",
       "url": "https://github.com/dart-lang/web",
@@ -527,7 +546,7 @@
     },
     {
       "name": "_fe_analyzer_shared",
-      "version": "103.0.0",
+      "version": "111.0.0",
       "kind": "transitive",
       "source": "hosted",
       "url": "https://github.com/dart-lang/sdk/tree/main/pkg/_fe_analyzer_shared",
@@ -550,10 +569,10 @@
     },
     {
       "name": "built_value",
-      "version": "8.13.0",
+      "version": "8.13.1",
       "kind": "transitive",
       "source": "hosted",
-      "url": "https://github.com/google/built_value.dart/tree/master/built_value",
+      "url": "https://github.com/dart-lang/build/tree/master/built_types/built_value",
       "level": 1,
       "dependencies": [
         "built_collection",
@@ -564,7 +583,7 @@
     },
     {
       "name": "cli_util",
-      "version": "0.6.0",
+      "version": "0.6.2",
       "kind": "transitive",
       "source": "hosted",
       "url": "https://github.com/dart-lang/tools/tree/main/pkgs/cli_util",
@@ -597,17 +616,6 @@
       "dependencies": [
         "clock",
         "collection"
-      ]
-    },
-    {
-      "name": "fetch_api",
-      "version": "2.3.1",
-      "kind": "transitive",
-      "source": "hosted",
-      "url": "https://github.com/Zekfad/fetch_api",
-      "level": 1,
-      "dependencies": [
-        "web"
       ]
     },
     {
@@ -809,7 +817,7 @@
     },
     {
       "name": "os_detect",
-      "version": "2.0.3",
+      "version": "2.0.4",
       "kind": "transitive",
       "source": "hosted",
       "url": "https://github.com/dart-lang/core/tree/main/pkgs/os_detect",
@@ -821,13 +829,13 @@
     },
     {
       "name": "package_config",
-      "version": "2.2.0",
+      "version": "3.0.0",
       "kind": "transitive",
       "source": "hosted",
       "url": "https://github.com/dart-lang/tools/tree/main/pkgs/package_config",
       "level": 1,
       "dependencies": [
-        "path"
+        "meta"
       ]
     },
     {
@@ -878,7 +886,7 @@
     },
     {
       "name": "posix",
-      "version": "6.5.2",
+      "version": "6.5.4",
       "kind": "transitive",
       "source": "hosted",
       "url": "https://github.com/onepub-dev/dart_posix",
@@ -915,7 +923,7 @@
     },
     {
       "name": "safe_local_storage",
-      "version": "2.0.6",
+      "version": "2.0.7",
       "kind": "transitive",
       "source": "hosted",
       "url": "https://github.com/alexmercerind/safe_local_storage.git",
@@ -927,7 +935,7 @@
     },
     {
       "name": "sembast",
-      "version": "3.8.11",
+      "version": "3.10.1",
       "kind": "direct",
       "source": "hosted",
       "url": "https://github.com/tekartik/sembast.dart/tree/master/sembast",
@@ -953,7 +961,7 @@
     },
     {
       "name": "sqflite_common",
-      "version": "2.5.13",
+      "version": "2.5.17",
       "kind": "direct",
       "source": "hosted",
       "url": "https://github.com/tekartik/sqflite/tree/master/sqflite_common",
@@ -984,6 +992,19 @@
       "level": 1,
       "dependencies": [
         "meta"
+      ]
+    },
+    {
+      "name": "tekaly_file_download_web",
+      "version": "0.1.1",
+      "kind": "transitive",
+      "source": "git",
+      "url": "https://github.com/tekartikprj/tekaly",
+      "gitPath": "packages/file_download_web",
+      "level": 1,
+      "dependencies": [
+        "path",
+        "web"
       ]
     },
     {
@@ -1071,6 +1092,18 @@
       ]
     },
     {
+      "name": "uuid",
+      "version": "4.6.0",
+      "kind": "transitive",
+      "source": "hosted",
+      "url": "https://github.com/Daegalus/dart-uuid",
+      "level": 1,
+      "dependencies": [
+        "crypto",
+        "fixnum"
+      ]
+    },
+    {
       "name": "web_socket",
       "version": "1.0.1",
       "kind": "transitive",
@@ -1106,7 +1139,7 @@
     },
     {
       "name": "archive",
-      "version": "4.3.0",
+      "version": "4.7.1",
       "kind": "direct",
       "source": "hosted",
       "url": "https://github.com/brendan-duncan/archive",
@@ -1140,17 +1173,6 @@
       ]
     },
     {
-      "name": "crypto",
-      "version": "3.0.7",
-      "kind": "transitive",
-      "source": "hosted",
-      "url": "https://github.com/dart-lang/core/tree/main/pkgs/crypto",
-      "level": 2,
-      "dependencies": [
-        "typed_data"
-      ]
-    },
-    {
       "name": "csslib",
       "version": "1.0.2",
       "kind": "transitive",
@@ -1170,6 +1192,7 @@
       "dependencies": [
         "characters",
         "collection",
+        "listen",
         "material_color_utilities",
         "meta",
         "sky_engine",
@@ -1191,25 +1214,14 @@
     },
     {
       "name": "frontend_server_client",
-      "version": "4.0.0",
+      "version": "4.2.0",
       "kind": "transitive",
       "source": "hosted",
-      "url": "https://github.com/dart-lang/webdev/tree/master/frontend_server_client",
+      "url": "https://github.com/dart-lang/sdk/tree/main/pkg/frontend_server_client",
       "level": 2,
       "dependencies": [
         "async",
-        "path"
-      ]
-    },
-    {
-      "name": "ftp_server",
-      "version": "2.3.2",
-      "kind": "transitive",
-      "source": "hosted",
-      "url": "https://github.com/abdelaziz-mahdy/ftp_server",
-      "level": 2,
-      "dependencies": [
-        "intl",
+        "package_config",
         "path"
       ]
     },
@@ -1227,7 +1239,7 @@
     },
     {
       "name": "http_multi_server",
-      "version": "3.2.2",
+      "version": "3.2.3",
       "kind": "transitive",
       "source": "hosted",
       "url": "https://github.com/dart-lang/http/tree/master/pkgs/http_multi_server",
@@ -1238,7 +1250,7 @@
     },
     {
       "name": "idb_shim",
-      "version": "2.9.10-2",
+      "version": "2.11.3",
       "kind": "direct",
       "source": "hosted",
       "url": "https://github.com/tekartik/idb_shim.dart/tree/master/idb_shim",
@@ -1254,7 +1266,7 @@
     },
     {
       "name": "jni",
-      "version": "1.0.3",
+      "version": "1.2.1",
       "kind": "transitive",
       "source": "hosted",
       "url": "https://github.com/dart-lang/native/tree/main/pkgs/jni",
@@ -1332,7 +1344,7 @@
     },
     {
       "name": "sembast_sqflite",
-      "version": "2.2.3",
+      "version": "2.2.4+2",
       "kind": "direct",
       "source": "hosted",
       "url": "https://github.com/tekartik/sembast_sqflite/tree/master/sembast_sqflite",
@@ -1483,7 +1495,7 @@
     },
     {
       "name": "dbus",
-      "version": "0.7.15",
+      "version": "0.8.1",
       "kind": "transitive",
       "source": "hosted",
       "url": "https://github.com/canonical/dbus.dart",
@@ -1497,7 +1509,7 @@
     },
     {
       "name": "file_picker_platform_interface",
-      "version": "4.0.0",
+      "version": "4.3.0",
       "kind": "transitive",
       "source": "hosted",
       "url": "https://github.com/vicajilau/flutter_file_picker/tree/main/packages/file_picker_platform_interface",
@@ -1511,7 +1523,7 @@
     },
     {
       "name": "firebase_core_platform_interface",
-      "version": "8.1.1",
+      "version": "8.2.0",
       "kind": "transitive",
       "source": "hosted",
       "url": "https://github.com/firebase/flutterfire/tree/main/packages/firebase_core/firebase_core_platform_interface",
@@ -1558,20 +1570,6 @@
       ]
     },
     {
-      "name": "flutter_markdown",
-      "version": "0.7.7+1",
-      "kind": "transitive",
-      "source": "hosted",
-      "url": "https://github.com/flutter/packages/tree/main/packages/flutter_markdown",
-      "level": 3,
-      "dependencies": [
-        "flutter",
-        "markdown",
-        "meta",
-        "path"
-      ]
-    },
-    {
       "name": "flutter_markdown_plus",
       "version": "1.0.12",
       "kind": "transitive",
@@ -1587,7 +1585,7 @@
     },
     {
       "name": "flutter_midi_command_platform_interface",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "kind": "transitive",
       "source": "hosted",
       "url": "https://github.com/InvisibleWrench/FlutterMidiCommand/tree/main/packages/flutter_midi_command_platform_interface",
@@ -1620,7 +1618,7 @@
     },
     {
       "name": "fs_shim",
-      "version": "2.5.7",
+      "version": "2.8.0",
       "kind": "direct",
       "source": "hosted",
       "url": "https://github.com/tekartik/fs_shim.dart/tree/master/fs",
@@ -1661,19 +1659,6 @@
       ]
     },
     {
-      "name": "gtk",
-      "version": "2.2.0",
-      "kind": "transitive",
-      "source": "hosted",
-      "url": "https://github.com/ubuntu-flutter-community/gtk.dart",
-      "level": 3,
-      "dependencies": [
-        "ffi",
-        "flutter",
-        "meta"
-      ]
-    },
-    {
       "name": "html",
       "version": "0.15.7",
       "kind": "transitive",
@@ -1700,26 +1685,8 @@
       ]
     },
     {
-      "name": "idb_shim_html_compat",
-      "version": "2.4.1+4",
-      "kind": "transitive",
-      "source": "git",
-      "url": "https://github.com/tekartik/idb_shim_more.dart",
-      "gitPath": "packages/idb_shim_html_compat",
-      "level": 3,
-      "dependencies": [
-        "collection",
-        "idb_shim",
-        "js",
-        "meta",
-        "path",
-        "sembast",
-        "web"
-      ]
-    },
-    {
       "name": "idb_sqflite",
-      "version": "1.4.6-1",
+      "version": "1.5.3",
       "kind": "direct",
       "source": "hosted",
       "url": "https://github.com/tekartik/idb_sqflite/tree/master/idb_sqflite",
@@ -1734,7 +1701,7 @@
     },
     {
       "name": "image",
-      "version": "4.10.1",
+      "version": "4.13.1",
       "kind": "transitive",
       "source": "hosted",
       "url": "https://github.com/brendan-duncan/image",
@@ -1758,7 +1725,7 @@
     },
     {
       "name": "jni_flutter",
-      "version": "1.0.3",
+      "version": "1.1.0",
       "kind": "transitive",
       "source": "hosted",
       "url": "https://github.com/dart-lang/native/tree/main/pkgs/jni_flutter",
@@ -1794,7 +1761,7 @@
     },
     {
       "name": "just_audio_windows",
-      "version": "0.2.3",
+      "version": "0.2.4",
       "kind": "transitive",
       "source": "hosted",
       "url": "https://github.com/bdlukaa/just_audio_windows/tree/master/just_audio_windows",
@@ -1924,26 +1891,13 @@
     },
     {
       "name": "record_platform_interface",
-      "version": "2.1.0",
+      "version": "2.2.0",
       "kind": "transitive",
       "source": "hosted",
       "url": "https://github.com/llfbandit/record/tree/main/record_platform_interface",
       "level": 3,
       "dependencies": [
         "flutter",
-        "plugin_platform_interface"
-      ]
-    },
-    {
-      "name": "screen_retriever_platform_interface",
-      "version": "0.2.2",
-      "kind": "transitive",
-      "source": "hosted",
-      "url": "https://github.com/leanflutter/screen_retriever/blob/main/packages/screen_retriever_platform_interface",
-      "level": 3,
-      "dependencies": [
-        "flutter",
-        "json_annotation",
         "plugin_platform_interface"
       ]
     },
@@ -1961,7 +1915,7 @@
     },
     {
       "name": "sembast_web",
-      "version": "2.4.6",
+      "version": "2.4.7",
       "kind": "direct",
       "source": "hosted",
       "url": "https://github.com/tekartik/sembast.dart/tree/master/sembast_web",
@@ -2000,7 +1954,7 @@
     },
     {
       "name": "sqflite_platform_interface",
-      "version": "2.4.2",
+      "version": "2.4.4",
       "kind": "direct",
       "source": "hosted",
       "url": "https://github.com/tekartik/sqflite/tree/master/sqflite_platform_interface",
@@ -2011,58 +1965,6 @@
         "platform",
         "plugin_platform_interface",
         "sqflite_common"
-      ]
-    },
-    {
-      "name": "tekartik_app_list_view_flutter",
-      "version": "0.1.0",
-      "kind": "direct",
-      "source": "git",
-      "url": "https://github.com/tekartik/app_flutter_utils.dart",
-      "gitPath": "app_list_view",
-      "level": 3,
-      "dependencies": [
-        "flutter"
-      ]
-    },
-    {
-      "name": "tekartik_app_rx_utils",
-      "version": "0.5.1",
-      "kind": "transitive",
-      "source": "git",
-      "url": "https://github.com/tekartik/app_flutter_utils.dart",
-      "gitPath": "app_rx_utils",
-      "level": 3,
-      "dependencies": [
-        "flutter",
-        "rxdart"
-      ]
-    },
-    {
-      "name": "tekartik_ftp_server_io",
-      "version": "1.0.0",
-      "kind": "transitive",
-      "source": "git",
-      "url": "https://github.com/tekartik/ftp.dart",
-      "gitPath": "ftp_server_io",
-      "level": 3,
-      "dependencies": [
-        "ftp_server",
-        "path",
-        "tekartik_ftp"
-      ]
-    },
-    {
-      "name": "tekartik_qrscan_flutter",
-      "version": "0.1.0",
-      "kind": "transitive",
-      "source": "git",
-      "url": "https://github.com/tekartik/app_camera.dart",
-      "gitPath": "qrscan_flutter",
-      "level": 3,
-      "dependencies": [
-        "flutter",
-        "tekartik_lints_flutter"
       ]
     },
     {
@@ -2090,26 +1992,15 @@
       ]
     },
     {
-      "name": "uuid",
-      "version": "4.6.0",
-      "kind": "transitive",
-      "source": "hosted",
-      "url": "https://github.com/Daegalus/dart-uuid",
-      "level": 3,
-      "dependencies": [
-        "crypto",
-        "fixnum"
-      ]
-    },
-    {
       "name": "vector_graphics_compiler",
-      "version": "1.3.0",
+      "version": "1.3.8",
       "kind": "transitive",
       "source": "hosted",
       "url": "https://github.com/flutter/packages/tree/main/packages/vector_graphics_compiler",
       "level": 3,
       "dependencies": [
         "args",
+        "cli_util",
         "meta",
         "path",
         "path_parsing",
@@ -2173,7 +2064,7 @@
     },
     {
       "name": "analyzer",
-      "version": "13.3.0",
+      "version": "14.7.0",
       "kind": "transitive",
       "source": "hosted",
       "url": "https://github.com/dart-lang/sdk/tree/main/pkg/analyzer",
@@ -2195,7 +2086,7 @@
     },
     {
       "name": "android_file_picker",
-      "version": "2.0.0",
+      "version": "2.2.2",
       "kind": "transitive",
       "source": "hosted",
       "url": "https://github.com/vicajilau/flutter_file_picker/tree/main/packages/file_picker_android",
@@ -2209,23 +2100,22 @@
     },
     {
       "name": "app_links_linux",
-      "version": "1.0.3",
+      "version": "1.0.5",
       "kind": "transitive",
       "source": "hosted",
-      "url": "https://github.com/llfbandit/app_links/tree/master/app_links_linux",
+      "url": "https://github.com/llfbandit/app_links/tree/main/app_links_linux",
       "level": 4,
       "dependencies": [
         "app_links_platform_interface",
-        "flutter",
-        "gtk"
+        "flutter"
       ]
     },
     {
       "name": "app_links_web",
-      "version": "1.0.4",
+      "version": "1.0.5",
       "kind": "transitive",
       "source": "hosted",
-      "url": "https://github.com/llfbandit/app_links/tree/master/app_links_web",
+      "url": "https://github.com/llfbandit/app_links/tree/main/app_links_web",
       "level": 4,
       "dependencies": [
         "app_links_platform_interface",
@@ -2312,7 +2202,7 @@
     },
     {
       "name": "bluez",
-      "version": "0.8.3",
+      "version": "0.9.0",
       "kind": "transitive",
       "source": "hosted",
       "url": "https://github.com/canonical/bluez.dart",
@@ -2358,6 +2248,20 @@
       ]
     },
     {
+      "name": "cupertino_ui",
+      "version": "1.1.7",
+      "kind": "transitive",
+      "source": "hosted",
+      "url": "https://github.com/flutter/packages/tree/main/packages/cupertino_ui",
+      "level": 4,
+      "dependencies": [
+        "collection",
+        "flutter",
+        "flutter_localizations",
+        "intl"
+      ]
+    },
+    {
       "name": "dart_jsonwebtoken",
       "version": "3.4.1",
       "kind": "transitive",
@@ -2371,35 +2275,8 @@
       ]
     },
     {
-      "name": "festenao_icon",
-      "version": "0.0.1",
-      "kind": "direct",
-      "source": "git",
-      "url": "https://github.com/tekaly/festenao",
-      "gitPath": "packages_flutter/festenao_icon",
-      "level": 4,
-      "dependencies": [
-        "flutter",
-        "material_symbols_icons"
-      ]
-    },
-    {
-      "name": "festenao_markdown",
-      "version": "0.1.0",
-      "kind": "direct",
-      "source": "git",
-      "url": "https://github.com/tekaly/festenao",
-      "gitPath": "packages_flutter/festenao_markdown",
-      "level": 4,
-      "dependencies": [
-        "flutter",
-        "flutter_markdown_plus",
-        "markdown"
-      ]
-    },
-    {
       "name": "file_picker_darwin",
-      "version": "2.1.2",
+      "version": "2.5.2",
       "kind": "transitive",
       "source": "hosted",
       "url": "https://github.com/vicajilau/flutter_file_picker/tree/main/packages/file_picker_darwin",
@@ -2413,7 +2290,7 @@
     },
     {
       "name": "file_picker_linux",
-      "version": "2.0.0",
+      "version": "2.0.5",
       "kind": "transitive",
       "source": "hosted",
       "url": "https://github.com/vicajilau/flutter_file_picker/tree/main/packages/file_picker_linux",
@@ -2428,7 +2305,7 @@
     },
     {
       "name": "file_picker_web",
-      "version": "4.0.0",
+      "version": "4.2.2",
       "kind": "transitive",
       "source": "hosted",
       "url": "https://github.com/vicajilau/flutter_file_picker/tree/main/packages/file_picker_web",
@@ -2471,7 +2348,7 @@
     },
     {
       "name": "flutter_midi_command_android",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "kind": "transitive",
       "source": "hosted",
       "url": "https://github.com/InvisibleWrench/FlutterMidiCommand/tree/main/packages/flutter_midi_command_android",
@@ -2483,7 +2360,7 @@
     },
     {
       "name": "flutter_midi_command_darwin",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "kind": "transitive",
       "source": "hosted",
       "url": "https://github.com/InvisibleWrench/FlutterMidiCommand/tree/main/packages/flutter_midi_command_darwin",
@@ -2495,7 +2372,7 @@
     },
     {
       "name": "flutter_midi_command_linux",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "kind": "transitive",
       "source": "hosted",
       "url": "https://github.com/InvisibleWrench/FlutterMidiCommand/tree/main/packages/flutter_midi_command_linux",
@@ -2508,7 +2385,7 @@
     },
     {
       "name": "flutter_midi_command_web",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "kind": "transitive",
       "source": "hosted",
       "url": "https://github.com/InvisibleWrench/FlutterMidiCommand/tree/main/packages/flutter_midi_command_web",
@@ -2522,7 +2399,7 @@
     },
     {
       "name": "flutter_midi_command_windows",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "kind": "transitive",
       "source": "hosted",
       "url": "https://github.com/InvisibleWrench/FlutterMidiCommand/tree/main/packages/flutter_midi_command_windows",
@@ -2560,7 +2437,7 @@
     },
     {
       "name": "grinder",
-      "version": "0.9.0",
+      "version": "0.10.2",
       "kind": "transitive",
       "source": "hosted",
       "url": "https://github.com/google/grinder.dart",
@@ -2648,7 +2525,7 @@
     },
     {
       "name": "mobile_scanner",
-      "version": "7.4.2",
+      "version": "7.5.0",
       "kind": "transitive",
       "source": "hosted",
       "url": "https://github.com/juliansteenbakker/mobile_scanner",
@@ -2735,7 +2612,7 @@
     },
     {
       "name": "process_run",
-      "version": "1.3.7",
+      "version": "1.4.4+1",
       "kind": "direct",
       "source": "hosted",
       "url": "https://github.com/tekartik/process_run.dart/blob/master/packages/process_run",
@@ -2753,7 +2630,7 @@
     },
     {
       "name": "record_android",
-      "version": "2.2.0",
+      "version": "2.3.0",
       "kind": "transitive",
       "source": "hosted",
       "url": "https://github.com/llfbandit/record/tree/main/record_android",
@@ -2764,11 +2641,11 @@
       ]
     },
     {
-      "name": "record_ios",
-      "version": "2.1.1",
+      "name": "record_darwin",
+      "version": "2.0.0",
       "kind": "transitive",
       "source": "hosted",
-      "url": "https://github.com/llfbandit/record/tree/main/record_ios",
+      "url": "https://github.com/llfbandit/record/tree/main/record_darwin",
       "level": 4,
       "dependencies": [
         "flutter",
@@ -2777,7 +2654,7 @@
     },
     {
       "name": "record_linux",
-      "version": "2.1.2",
+      "version": "2.2.0",
       "kind": "transitive",
       "source": "hosted",
       "url": "https://github.com/llfbandit/record/tree/main/record_linux",
@@ -2788,20 +2665,8 @@
       ]
     },
     {
-      "name": "record_macos",
-      "version": "2.1.1",
-      "kind": "transitive",
-      "source": "hosted",
-      "url": "https://github.com/llfbandit/record/tree/main/record_macos",
-      "level": 4,
-      "dependencies": [
-        "flutter",
-        "record_platform_interface"
-      ]
-    },
-    {
       "name": "record_web",
-      "version": "2.1.3",
+      "version": "2.2.0",
       "kind": "transitive",
       "source": "hosted",
       "url": "https://github.com/llfbandit/record/tree/main/record_web",
@@ -2815,7 +2680,7 @@
     },
     {
       "name": "record_windows",
-      "version": "2.3.0",
+      "version": "2.4.0",
       "kind": "transitive",
       "source": "hosted",
       "url": "https://github.com/llfbandit/record/tree/main/record_windows",
@@ -2826,63 +2691,15 @@
       ]
     },
     {
-      "name": "screen_retriever_linux",
-      "version": "0.2.2",
-      "kind": "transitive",
-      "source": "hosted",
-      "url": "https://github.com/leanflutter/screen_retriever/tree/main/packages/screen_retriever_linux",
-      "level": 4,
-      "dependencies": [
-        "flutter",
-        "screen_retriever_platform_interface"
-      ]
-    },
-    {
-      "name": "screen_retriever_macos",
-      "version": "0.2.2",
-      "kind": "transitive",
-      "source": "hosted",
-      "url": "https://github.com/leanflutter/screen_retriever/tree/main/packages/screen_retriever_macos",
-      "level": 4,
-      "dependencies": [
-        "flutter",
-        "screen_retriever_platform_interface"
-      ]
-    },
-    {
-      "name": "screen_retriever_windows",
-      "version": "0.2.2",
-      "kind": "transitive",
-      "source": "hosted",
-      "url": "https://github.com/leanflutter/screen_retriever/tree/main/packages/screen_retriever_windows",
-      "level": 4,
-      "dependencies": [
-        "flutter",
-        "screen_retriever_platform_interface"
-      ]
-    },
-    {
       "name": "shared_preferences_android",
-      "version": "2.4.28",
+      "version": "2.5.5",
       "kind": "transitive",
       "source": "hosted",
       "url": "https://github.com/flutter/packages/tree/main/packages/shared_preferences/shared_preferences_android",
       "level": 4,
       "dependencies": [
         "flutter",
-        "meta",
-        "shared_preferences_platform_interface"
-      ]
-    },
-    {
-      "name": "shared_preferences_foundation",
-      "version": "2.5.7",
-      "kind": "transitive",
-      "source": "hosted",
-      "url": "https://github.com/flutter/packages/tree/main/packages/shared_preferences/shared_preferences_foundation",
-      "level": 4,
-      "dependencies": [
-        "flutter",
+        "jni",
         "meta",
         "shared_preferences_platform_interface"
       ]
@@ -2903,7 +2720,7 @@
     },
     {
       "name": "shelf",
-      "version": "1.4.2",
+      "version": "1.4.3",
       "kind": "transitive",
       "source": "hosted",
       "url": "https://github.com/dart-lang/shelf/tree/master/pkgs/shelf",
@@ -2919,7 +2736,7 @@
     },
     {
       "name": "sqflite_android",
-      "version": "2.4.4",
+      "version": "2.4.6",
       "kind": "direct",
       "source": "hosted",
       "url": "https://github.com/tekartik/sqflite/tree/master/sqflite_android",
@@ -2933,7 +2750,7 @@
     },
     {
       "name": "sqflite_darwin",
-      "version": "2.4.4",
+      "version": "2.4.6",
       "kind": "direct",
       "source": "hosted",
       "url": "https://github.com/tekartik/sqflite/tree/master/sqflite_darwin",
@@ -2947,17 +2764,16 @@
       ]
     },
     {
-      "name": "tekartik_app_sdb_ui_flutter",
+      "name": "tekartik_app_image_webp",
       "version": "0.1.0",
-      "kind": "direct",
+      "kind": "transitive",
       "source": "git",
-      "url": "https://github.com/tekartik/app_flutter_utils.dart",
-      "gitPath": "app_sdb_ui",
+      "url": "https://github.com/tekartik/app_image.dart",
+      "gitPath": "packages/app_image_webp",
       "level": 4,
       "dependencies": [
-        "flutter",
-        "idb_shim",
-        "tekartik_app_list_view_flutter"
+        "collection",
+        "image"
       ]
     },
     {
@@ -2978,7 +2794,7 @@
     },
     {
       "name": "test_api",
-      "version": "0.7.12",
+      "version": "0.7.14",
       "kind": "transitive",
       "source": "hosted",
       "url": "https://github.com/dart-lang/test/tree/master/pkgs/test_api",
@@ -2997,7 +2813,7 @@
     },
     {
       "name": "url_launcher_android",
-      "version": "6.3.33",
+      "version": "6.3.35",
       "kind": "transitive",
       "source": "hosted",
       "url": "https://github.com/flutter/packages/tree/main/packages/url_launcher/url_launcher_android",
@@ -3089,7 +2905,7 @@
     },
     {
       "name": "webview_flutter_wkwebview",
-      "version": "3.26.2",
+      "version": "3.27.2",
       "kind": "transitive",
       "source": "hosted",
       "url": "https://github.com/flutter/packages/tree/main/packages/webview_flutter/webview_flutter_wkwebview",
@@ -3103,7 +2919,7 @@
     },
     {
       "name": "windows_file_picker",
-      "version": "2.0.0",
+      "version": "2.0.2",
       "kind": "transitive",
       "source": "hosted",
       "url": "https://github.com/vicajilau/flutter_file_picker/tree/main/packages/file_picker_windows",
@@ -3134,7 +2950,7 @@
     },
     {
       "name": "youtube_player_iframe_web",
-      "version": "3.1.3",
+      "version": "3.1.5",
       "kind": "transitive",
       "source": "hosted",
       "url": "https://github.com/sarbagyastha/youtube_player_flutter/tree/main/packages/youtube_player_iframe_web",
@@ -3175,7 +2991,7 @@
     },
     {
       "name": "aws_common",
-      "version": "0.7.15",
+      "version": "0.7.16",
       "kind": "transitive",
       "source": "hosted",
       "url": "https://github.com/aws-amplify/amplify-flutter/tree/main/packages/aws_common",
@@ -3199,6 +3015,21 @@
       ]
     },
     {
+      "name": "basic_utils",
+      "version": "5.8.2",
+      "kind": "transitive",
+      "source": "hosted",
+      "url": "https://github.com/Ephenodrom/Dart-Basic-Utils",
+      "level": 5,
+      "dependencies": [
+        "archive",
+        "http",
+        "json_annotation",
+        "logging",
+        "pointycastle"
+      ]
+    },
+    {
       "name": "build",
       "version": "4.0.11",
       "kind": "transitive",
@@ -3216,7 +3047,7 @@
     },
     {
       "name": "code_assets",
-      "version": "2.1.0",
+      "version": "2.2.0",
       "kind": "transitive",
       "source": "hosted",
       "url": "https://github.com/dart-lang/native/tree/main/pkgs/code_assets",
@@ -3229,7 +3060,7 @@
     },
     {
       "name": "coverage",
-      "version": "1.15.1",
+      "version": "1.16.2",
       "kind": "transitive",
       "source": "hosted",
       "url": "https://github.com/dart-lang/tools/tree/main/pkgs/coverage",
@@ -3237,6 +3068,7 @@
       "dependencies": [
         "args",
         "cli_config",
+        "cli_util",
         "glob",
         "logging",
         "meta",
@@ -3250,7 +3082,7 @@
     },
     {
       "name": "dart_style",
-      "version": "3.1.13",
+      "version": "3.1.14",
       "kind": "transitive",
       "source": "hosted",
       "url": "https://github.com/dart-lang/dart_style",
@@ -3283,7 +3115,7 @@
     },
     {
       "name": "dev_build",
-      "version": "1.1.12",
+      "version": "1.2.2+1",
       "kind": "direct",
       "source": "hosted",
       "url": "https://github.com/tekartik/dev_test.dart/tree/master/dev_build",
@@ -3314,20 +3146,8 @@
       ]
     },
     {
-      "name": "fetch_client",
-      "version": "1.2.1",
-      "kind": "transitive",
-      "source": "hosted",
-      "url": "https://github.com/Zekfad/fetch_client",
-      "level": 5,
-      "dependencies": [
-        "fetch_api",
-        "http"
-      ]
-    },
-    {
       "name": "file_picker",
-      "version": "13.1.0",
+      "version": "13.4.1",
       "kind": "transitive",
       "source": "hosted",
       "url": "https://github.com/vicajilau/flutter_file_picker/tree/main/packages/file_picker",
@@ -3359,7 +3179,7 @@
     },
     {
       "name": "firebase_core",
-      "version": "4.15.0",
+      "version": "4.15.2",
       "kind": "transitive",
       "source": "hosted",
       "url": "https://github.com/firebase/flutterfire/tree/main/packages/firebase_core/firebase_core",
@@ -3373,7 +3193,7 @@
     },
     {
       "name": "flutter_midi_command",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "kind": "transitive",
       "source": "hosted",
       "url": "https://github.com/InvisibleWrench/FlutterMidiCommand",
@@ -3432,7 +3252,7 @@
     },
     {
       "name": "image_picker_platform_interface",
-      "version": "2.11.1",
+      "version": "2.11.2",
       "kind": "transitive",
       "source": "hosted",
       "url": "https://github.com/flutter/packages/tree/main/packages/image_picker/image_picker_platform_interface",
@@ -3460,6 +3280,23 @@
       ]
     },
     {
+      "name": "material_ui",
+      "version": "1.12.0",
+      "kind": "transitive",
+      "source": "hosted",
+      "url": "https://github.com/flutter/packages/tree/main/packages/material_ui",
+      "level": 5,
+      "dependencies": [
+        "collection",
+        "cupertino_ui",
+        "flutter",
+        "flutter_localizations",
+        "intl",
+        "material_color_utilities",
+        "vector_math"
+      ]
+    },
+    {
       "name": "media_kit",
       "version": "1.2.6",
       "kind": "transitive",
@@ -3482,7 +3319,7 @@
     },
     {
       "name": "package_info_plus",
-      "version": "10.2.1",
+      "version": "10.2.2",
       "kind": "transitive",
       "source": "hosted",
       "url": "https://github.com/fluttercommunity/plus_plugins/tree/main/packages/package_info_plus/package_info_plus",
@@ -3517,7 +3354,7 @@
     },
     {
       "name": "pubspec_parse",
-      "version": "1.6.0",
+      "version": "1.7.0",
       "kind": "transitive",
       "source": "hosted",
       "url": "https://github.com/dart-lang/tools/tree/main/pkgs/pubspec_parse",
@@ -3532,7 +3369,7 @@
     },
     {
       "name": "record",
-      "version": "7.1.1",
+      "version": "7.2.0",
       "kind": "transitive",
       "source": "hosted",
       "url": "https://github.com/llfbandit/record/tree/main/record",
@@ -3540,9 +3377,8 @@
       "dependencies": [
         "flutter",
         "record_android",
-        "record_ios",
+        "record_darwin",
         "record_linux",
-        "record_macos",
         "record_platform_interface",
         "record_web",
         "record_windows"
@@ -3550,7 +3386,7 @@
     },
     {
       "name": "riverpod",
-      "version": "3.4.3",
+      "version": "3.5.0",
       "kind": "transitive",
       "source": "hosted",
       "url": "https://github.com/rrousselGit/riverpod",
@@ -3565,21 +3401,6 @@
         "state_notifier",
         "test_api",
         "uuid"
-      ]
-    },
-    {
-      "name": "screen_retriever",
-      "version": "0.2.2",
-      "kind": "transitive",
-      "source": "hosted",
-      "url": "https://github.com/leanflutter/screen_retriever",
-      "level": 5,
-      "dependencies": [
-        "flutter",
-        "screen_retriever_linux",
-        "screen_retriever_macos",
-        "screen_retriever_platform_interface",
-        "screen_retriever_windows"
       ]
     },
     {
@@ -3616,7 +3437,7 @@
     },
     {
       "name": "shelf_static",
-      "version": "1.1.3",
+      "version": "1.2.0",
       "kind": "transitive",
       "source": "hosted",
       "url": "https://github.com/dart-lang/shelf/tree/master/pkgs/shelf_static",
@@ -3644,7 +3465,7 @@
     },
     {
       "name": "sqflite",
-      "version": "2.4.4",
+      "version": "2.4.6",
       "kind": "direct",
       "source": "hosted",
       "url": "https://github.com/tekartik/sqflite/tree/master/sqflite",
@@ -3659,22 +3480,21 @@
       ]
     },
     {
-      "name": "tekartik_qrscan_flutter_mobile_scanner",
+      "name": "tekartik_apple_build",
       "version": "0.1.0",
-      "kind": "direct",
+      "kind": "transitive",
       "source": "git",
-      "url": "https://github.com/tekartik/app_camera.dart",
-      "gitPath": "qrscan_flutter_mobile_scanner",
+      "url": "https://github.com/tekartik/app_build.dart",
+      "gitPath": "packages/apple_build",
       "level": 5,
       "dependencies": [
-        "flutter",
-        "mobile_scanner",
-        "tekartik_qrscan_flutter"
+        "path",
+        "process_run"
       ]
     },
     {
       "name": "url_launcher",
-      "version": "6.3.2",
+      "version": "6.3.3",
       "kind": "transitive",
       "source": "hosted",
       "url": "https://github.com/flutter/packages/tree/main/packages/url_launcher/url_launcher",
@@ -3692,7 +3512,7 @@
     },
     {
       "name": "vector_graphics",
-      "version": "1.2.3",
+      "version": "1.3.2",
       "kind": "transitive",
       "source": "hosted",
       "url": "https://github.com/flutter/packages/tree/main/packages/vector_graphics",
@@ -3788,7 +3608,7 @@
     },
     {
       "name": "build_daemon",
-      "version": "4.1.6",
+      "version": "4.1.7",
       "kind": "transitive",
       "source": "hosted",
       "url": "https://github.com/dart-lang/build/tree/master/build_daemon",
@@ -3827,7 +3647,7 @@
     },
     {
       "name": "cv",
-      "version": "1.1.12",
+      "version": "1.1.15",
       "kind": "direct",
       "source": "hosted",
       "url": "https://github.com/tekartik/cv.dart/tree/main/packages/cv",
@@ -3837,6 +3657,20 @@
         "matcher",
         "meta",
         "pub_semver"
+      ]
+    },
+    {
+      "name": "festenao_icon",
+      "version": "0.0.1",
+      "kind": "direct",
+      "source": "git",
+      "url": "https://github.com/tekaly/festenao",
+      "gitPath": "packages_flutter/festenao_icon",
+      "level": 6,
+      "dependencies": [
+        "flutter",
+        "material_symbols_icons",
+        "material_ui"
       ]
     },
     {
@@ -3855,7 +3689,7 @@
     },
     {
       "name": "file_selector_ios",
-      "version": "0.5.3+6",
+      "version": "0.5.3+7",
       "kind": "transitive",
       "source": "hosted",
       "url": "https://github.com/flutter/packages/tree/main/packages/file_selector/file_selector_ios",
@@ -3882,7 +3716,7 @@
     },
     {
       "name": "file_selector_macos",
-      "version": "0.9.5+1",
+      "version": "0.9.5+2",
       "kind": "transitive",
       "source": "hosted",
       "url": "https://github.com/flutter/packages/tree/main/packages/file_selector/file_selector_macos",
@@ -3924,7 +3758,7 @@
     },
     {
       "name": "flutter_svg",
-      "version": "2.3.0",
+      "version": "2.5.1",
       "kind": "transitive",
       "source": "hosted",
       "url": "https://github.com/flutter/packages/tree/main/third_party/packages/flutter_svg",
@@ -3935,6 +3769,19 @@
         "vector_graphics",
         "vector_graphics_codec",
         "vector_graphics_compiler"
+      ]
+    },
+    {
+      "name": "ftp_server",
+      "version": "2.4.0",
+      "kind": "transitive",
+      "source": "hosted",
+      "url": "https://github.com/abdelaziz-mahdy/ftp_server",
+      "level": 6,
+      "dependencies": [
+        "basic_utils",
+        "intl",
+        "path"
       ]
     },
     {
@@ -3966,7 +3813,7 @@
     },
     {
       "name": "googleapis_auth",
-      "version": "2.3.4",
+      "version": "2.3.7",
       "kind": "transitive",
       "source": "hosted",
       "url": "https://github.com/google/googleapis.dart/tree/master/googleapis_auth",
@@ -3982,7 +3829,7 @@
     },
     {
       "name": "image_picker_android",
-      "version": "0.8.13+23",
+      "version": "0.8.13+25",
       "kind": "transitive",
       "source": "hosted",
       "url": "https://github.com/flutter/packages/tree/main/packages/image_picker/image_picker_android",
@@ -4011,7 +3858,7 @@
     },
     {
       "name": "image_picker_ios",
-      "version": "0.8.13+8",
+      "version": "0.8.13+16",
       "kind": "transitive",
       "source": "hosted",
       "url": "https://github.com/flutter/packages/tree/main/packages/image_picker/image_picker_ios",
@@ -4037,7 +3884,7 @@
     },
     {
       "name": "native_toolchain_c",
-      "version": "0.19.5",
+      "version": "0.19.6",
       "kind": "transitive",
       "source": "hosted",
       "url": "https://github.com/dart-lang/native/tree/main/pkgs/native_toolchain_c",
@@ -4055,7 +3902,7 @@
     },
     {
       "name": "objective_c",
-      "version": "9.6.0",
+      "version": "9.6.4",
       "kind": "transitive",
       "source": "hosted",
       "url": "https://github.com/dart-lang/native/tree/main/pkgs/objective_c",
@@ -4072,7 +3919,7 @@
     },
     {
       "name": "pubglobalupdate",
-      "version": "1.1.0",
+      "version": "1.1.3",
       "kind": "direct",
       "source": "hosted",
       "url": "https://github.com/tekartik/pubglobalupdate.dart",
@@ -4100,7 +3947,7 @@
     },
     {
       "name": "riverpod_annotation",
-      "version": "4.0.7",
+      "version": "4.0.8",
       "kind": "transitive",
       "source": "hosted",
       "url": "https://github.com/rrousselGit/riverpod",
@@ -4125,23 +3972,6 @@
       ]
     },
     {
-      "name": "shared_preferences",
-      "version": "2.5.5",
-      "kind": "transitive",
-      "source": "hosted",
-      "url": "https://github.com/flutter/packages/tree/main/packages/shared_preferences/shared_preferences",
-      "level": 6,
-      "dependencies": [
-        "flutter",
-        "shared_preferences_android",
-        "shared_preferences_foundation",
-        "shared_preferences_linux",
-        "shared_preferences_platform_interface",
-        "shared_preferences_web",
-        "shared_preferences_windows"
-      ]
-    },
-    {
       "name": "shelf_packages_handler",
       "version": "3.0.2",
       "kind": "transitive",
@@ -4156,7 +3986,7 @@
     },
     {
       "name": "source_gen",
-      "version": "4.2.4",
+      "version": "4.3.1",
       "kind": "transitive",
       "source": "hosted",
       "url": "https://github.com/dart-lang/source_gen/tree/master/source_gen",
@@ -4185,10 +4015,38 @@
         "collection",
         "flutter",
         "matcher",
+        "material_ui",
         "meta",
         "path",
         "sqflite_common",
         "synchronized"
+      ]
+    },
+    {
+      "name": "tekartik_app_list_view_flutter",
+      "version": "0.1.0",
+      "kind": "direct",
+      "source": "git",
+      "url": "https://github.com/tekartik/app_flutter_utils.dart",
+      "gitPath": "app_list_view",
+      "level": 6,
+      "dependencies": [
+        "flutter",
+        "material_ui"
+      ]
+    },
+    {
+      "name": "tekartik_app_rx_utils",
+      "version": "0.5.1",
+      "kind": "transitive",
+      "source": "git",
+      "url": "https://github.com/tekartik/app_flutter_utils.dart",
+      "gitPath": "app_rx_utils",
+      "level": 6,
+      "dependencies": [
+        "flutter",
+        "material_ui",
+        "rxdart"
       ]
     },
     {
@@ -4207,8 +4065,22 @@
       ]
     },
     {
+      "name": "tekartik_qrscan_flutter",
+      "version": "0.1.0",
+      "kind": "transitive",
+      "source": "git",
+      "url": "https://github.com/tekartik/app_camera.dart",
+      "gitPath": "qrscan_flutter",
+      "level": 6,
+      "dependencies": [
+        "flutter",
+        "material_ui",
+        "tekartik_lints_flutter"
+      ]
+    },
+    {
       "name": "test_core",
-      "version": "0.6.18",
+      "version": "0.6.20",
       "kind": "transitive",
       "source": "hosted",
       "url": "https://github.com/dart-lang/test/tree/master/pkgs/test_core",
@@ -4239,7 +4111,7 @@
     },
     {
       "name": "wakelock_plus",
-      "version": "1.8.0",
+      "version": "1.8.2",
       "kind": "transitive",
       "source": "hosted",
       "url": "https://github.com/fluttercommunity/wakelock_plus/tree/main/wakelock_plus",
@@ -4256,27 +4128,15 @@
       ]
     },
     {
-      "name": "window_manager",
-      "version": "0.5.2",
-      "kind": "transitive",
-      "source": "hosted",
-      "url": "https://github.com/leanflutter/window_manager",
-      "level": 6,
-      "dependencies": [
-        "flutter",
-        "path",
-        "screen_retriever"
-      ]
-    },
-    {
       "name": "youtube_player_iframe",
-      "version": "6.0.2",
+      "version": "6.0.4",
       "kind": "transitive",
       "source": "hosted",
       "url": "https://github.com/sarbagyastha/youtube_player_flutter",
       "level": 6,
       "dependencies": [
         "flutter",
+        "material_ui",
         "meta",
         "url_launcher",
         "webview_flutter",
@@ -4287,7 +4147,7 @@
     },
     {
       "name": "build_runner",
-      "version": "2.16.1",
+      "version": "2.16.2",
       "kind": "transitive",
       "source": "hosted",
       "url": "https://github.com/dart-lang/build/tree/master/build_runner",
@@ -4327,12 +4187,13 @@
     },
     {
       "name": "build_version",
-      "version": "2.1.3",
+      "version": "2.2.1",
       "kind": "transitive",
       "source": "hosted",
       "url": "https://github.com/kevmoo/build_version",
       "level": 7,
       "dependencies": [
+        "args",
         "build",
         "build_config",
         "pubspec_parse"
@@ -4371,6 +4232,21 @@
       ]
     },
     {
+      "name": "cnativeapi",
+      "version": "0.6.2",
+      "kind": "transitive",
+      "source": "hosted",
+      "url": "https://github.com/libnativeapi/nativeapi/tree/main/bindings/dart/cnativeapi",
+      "level": 7,
+      "dependencies": [
+        "code_assets",
+        "ffi",
+        "hooks",
+        "logging",
+        "native_toolchain_c"
+      ]
+    },
+    {
       "name": "crypto_keys",
       "version": "0.3.1",
       "kind": "transitive",
@@ -4386,7 +4262,7 @@
     },
     {
       "name": "dev_test",
-      "version": "1.0.4",
+      "version": "1.0.5",
       "kind": "direct",
       "source": "hosted",
       "url": "https://github.com/tekartik/dev_test.dart/tree/master/dev_test",
@@ -4502,7 +4378,7 @@
     },
     {
       "name": "grpc",
-      "version": "5.1.0",
+      "version": "5.2.0",
       "kind": "transitive",
       "source": "hosted",
       "url": "https://github.com/grpc/grpc-dart",
@@ -4609,8 +4485,23 @@
       ]
     },
     {
+      "name": "shared_preferences_foundation",
+      "version": "2.6.2",
+      "kind": "transitive",
+      "source": "hosted",
+      "url": "https://github.com/flutter/packages/tree/main/packages/shared_preferences/shared_preferences_foundation",
+      "level": 7,
+      "dependencies": [
+        "ffi",
+        "flutter",
+        "meta",
+        "objective_c",
+        "shared_preferences_platform_interface"
+      ]
+    },
+    {
       "name": "sqlite3",
-      "version": "3.6.0",
+      "version": "3.9.2",
       "kind": "transitive",
       "source": "hosted",
       "url": "https://github.com/simolus3/sqlite3.dart/tree/main/sqlite3",
@@ -4641,6 +4532,21 @@
       ]
     },
     {
+      "name": "tekartik_app_sdb_ui_flutter",
+      "version": "0.1.0",
+      "kind": "direct",
+      "source": "git",
+      "url": "https://github.com/tekartik/app_flutter_utils.dart",
+      "gitPath": "app_sdb_ui",
+      "level": 7,
+      "dependencies": [
+        "flutter",
+        "idb_shim",
+        "material_ui",
+        "tekartik_app_list_view_flutter"
+      ]
+    },
+    {
       "name": "tekartik_common_utils",
       "version": "1.0.0",
       "kind": "direct",
@@ -4659,6 +4565,20 @@
       ]
     },
     {
+      "name": "tekartik_ftp_server_io",
+      "version": "1.0.0",
+      "kind": "transitive",
+      "source": "git",
+      "url": "https://github.com/tekartik/ftp.dart",
+      "gitPath": "ftp_server_io",
+      "level": 7,
+      "dependencies": [
+        "ftp_server",
+        "path",
+        "tekartik_ftp"
+      ]
+    },
+    {
       "name": "tekartik_mail_aws_ses",
       "version": "0.1.0",
       "kind": "transitive",
@@ -4673,8 +4593,40 @@
       ]
     },
     {
+      "name": "tekartik_notepad_sqflite_common",
+      "version": "1.0.0",
+      "kind": "transitive",
+      "source": "git",
+      "url": "https://github.com/alextekartik/flutter_app_example",
+      "gitPath": "notepad_sqflite_common",
+      "level": 7,
+      "dependencies": [
+        "cupertino_icons",
+        "cv",
+        "flutter",
+        "material_ui",
+        "sqflite_common",
+        "synchronized"
+      ]
+    },
+    {
+      "name": "tekartik_qrscan_flutter_mobile_scanner",
+      "version": "0.1.0",
+      "kind": "direct",
+      "source": "git",
+      "url": "https://github.com/tekartik/app_camera.dart",
+      "gitPath": "qrscan_flutter_mobile_scanner",
+      "level": 7,
+      "dependencies": [
+        "flutter",
+        "material_ui",
+        "mobile_scanner",
+        "tekartik_qrscan_flutter"
+      ]
+    },
+    {
       "name": "test",
-      "version": "1.31.1",
+      "version": "1.32.0",
       "kind": "transitive",
       "source": "hosted",
       "url": "https://github.com/dart-lang/test/tree/master/pkgs/test",
@@ -4709,7 +4661,7 @@
     },
     {
       "name": "build_web_compilers",
-      "version": "4.8.10",
+      "version": "4.8.12",
       "kind": "transitive",
       "source": "hosted",
       "url": "https://github.com/dart-lang/build/tree/master/builder_pkgs/build_web_compilers",
@@ -4757,7 +4709,7 @@
     },
     {
       "name": "cloud_functions",
-      "version": "6.5.0",
+      "version": "6.5.1",
       "kind": "transitive",
       "source": "hosted",
       "url": "https://github.com/firebase/flutterfire/tree/main/packages/cloud_functions/cloud_functions",
@@ -4911,7 +4863,7 @@
     },
     {
       "name": "image_picker",
-      "version": "1.2.3",
+      "version": "1.2.4",
       "kind": "transitive",
       "source": "hosted",
       "url": "https://github.com/flutter/packages/tree/main/packages/image_picker/image_picker",
@@ -4925,6 +4877,18 @@
         "image_picker_macos",
         "image_picker_platform_interface",
         "image_picker_windows"
+      ]
+    },
+    {
+      "name": "nativeapi",
+      "version": "0.6.2",
+      "kind": "transitive",
+      "source": "hosted",
+      "url": "https://github.com/libnativeapi/nativeapi/tree/main/bindings/dart/nativeapi",
+      "level": 8,
+      "dependencies": [
+        "cnativeapi",
+        "ffi"
       ]
     },
     {
@@ -4953,6 +4917,7 @@
       "level": 8,
       "dependencies": [
         "flutter",
+        "material_ui",
         "record",
         "tekartik_common_utils"
       ]
@@ -4981,6 +4946,7 @@
       "level": 8,
       "dependencies": [
         "flutter",
+        "material_ui",
         "sembast",
         "tekartik_common_utils"
       ]
@@ -5005,8 +4971,25 @@
       ]
     },
     {
+      "name": "shared_preferences",
+      "version": "2.5.6",
+      "kind": "transitive",
+      "source": "hosted",
+      "url": "https://github.com/flutter/packages/tree/main/packages/shared_preferences/shared_preferences",
+      "level": 8,
+      "dependencies": [
+        "flutter",
+        "shared_preferences_android",
+        "shared_preferences_foundation",
+        "shared_preferences_linux",
+        "shared_preferences_platform_interface",
+        "shared_preferences_web",
+        "shared_preferences_windows"
+      ]
+    },
+    {
       "name": "sqflite_common_ffi",
-      "version": "2.4.3",
+      "version": "2.4.7",
       "kind": "direct",
       "source": "hosted",
       "url": "https://github.com/tekartik/sqflite/tree/master/sqflite_common_ffi",
@@ -5020,8 +5003,24 @@
       ]
     },
     {
+      "name": "sqflite_common_test",
+      "version": "0.5.0",
+      "kind": "transitive",
+      "source": "git",
+      "url": "https://github.com/tekartik/sqflite",
+      "gitPath": "sqflite_common_test",
+      "level": 8,
+      "dependencies": [
+        "path",
+        "pub_semver",
+        "sqflite_common",
+        "synchronized",
+        "test"
+      ]
+    },
+    {
       "name": "sqlite3_connection_pool",
-      "version": "0.2.11",
+      "version": "0.2.17",
       "kind": "transitive",
       "source": "hosted",
       "url": "https://github.com/simolus3/sqlite3.dart/tree/main/sqlite3_connection_pool",
@@ -5036,7 +5035,7 @@
     },
     {
       "name": "sqlite3_web",
-      "version": "0.9.5",
+      "version": "0.9.7",
       "kind": "transitive",
       "source": "hosted",
       "url": "https://github.com/simolus3/sqlite3.dart",
@@ -5087,6 +5086,7 @@
       "level": 8,
       "dependencies": [
         "flutter",
+        "material_ui",
         "tekaly_lyrics_core"
       ]
     },
@@ -5229,6 +5229,7 @@
         "dev_build",
         "image",
         "path",
+        "tekartik_app_image_webp",
         "tekartik_common_utils"
       ]
     },
@@ -5242,6 +5243,7 @@
       "level": 8,
       "dependencies": [
         "flutter",
+        "material_ui",
         "tekartik_common_utils"
       ]
     },
@@ -5578,7 +5580,7 @@
     },
     {
       "name": "tekartik_prefs",
-      "version": "1.1.1",
+      "version": "2.0.0",
       "kind": "transitive",
       "source": "git",
       "url": "https://github.com/tekartik/prefs.dart",
@@ -5611,7 +5613,7 @@
     },
     {
       "name": "tekartik_test_menu",
-      "version": "0.8.0",
+      "version": "0.8.1",
       "kind": "transitive",
       "source": "git",
       "url": "https://github.com/tekartik/test_menu.dart",
@@ -5691,7 +5693,7 @@
     },
     {
       "name": "cloud_firestore",
-      "version": "6.10.0",
+      "version": "6.10.2",
       "kind": "transitive",
       "source": "hosted",
       "url": "https://github.com/firebase/flutterfire/tree/main/packages/cloud_firestore/cloud_firestore",
@@ -5704,22 +5706,6 @@
         "firebase_core_platform_interface",
         "flutter",
         "meta"
-      ]
-    },
-    {
-      "name": "dev_flutter_test",
-      "version": "0.3.0",
-      "kind": "direct",
-      "source": "git",
-      "url": "https://github.com/tekartik/dev_flutter_test",
-      "gitPath": "dev_flutter_test",
-      "level": 9,
-      "dependencies": [
-        "dev_test",
-        "flutter",
-        "flutter_test",
-        "meta",
-        "tekartik_test_menu_flutter"
       ]
     },
     {
@@ -5741,7 +5727,7 @@
     },
     {
       "name": "firebase_app_check",
-      "version": "0.4.8",
+      "version": "0.4.9",
       "kind": "transitive",
       "source": "hosted",
       "url": "https://github.com/firebase/flutterfire/tree/main/packages/firebase_app_check/firebase_app_check",
@@ -5756,7 +5742,7 @@
     },
     {
       "name": "firebase_auth",
-      "version": "6.7.0",
+      "version": "6.7.1",
       "kind": "transitive",
       "source": "hosted",
       "url": "https://github.com/firebase/flutterfire/tree/main/packages/firebase_auth/firebase_auth",
@@ -5772,7 +5758,7 @@
     },
     {
       "name": "firebase_storage",
-      "version": "13.6.0",
+      "version": "13.6.1",
       "kind": "transitive",
       "source": "hosted",
       "url": "https://github.com/firebase/flutterfire/tree/main/packages/firebase_storage/firebase_storage",
@@ -5788,7 +5774,7 @@
     },
     {
       "name": "flutter_riverpod",
-      "version": "3.4.3",
+      "version": "3.5.0",
       "kind": "transitive",
       "source": "hosted",
       "url": "https://github.com/rrousselGit/riverpod",
@@ -5797,6 +5783,7 @@
         "collection",
         "flutter",
         "flutter_test",
+        "material_ui",
         "meta",
         "riverpod",
         "state_notifier"
@@ -5892,6 +5879,19 @@
       ]
     },
     {
+      "name": "nativeapi_flutter",
+      "version": "0.6.2",
+      "kind": "transitive",
+      "source": "hosted",
+      "url": "https://github.com/libnativeapi/nativeapi/tree/main/bindings/dart/nativeapi_flutter",
+      "level": 9,
+      "dependencies": [
+        "flutter",
+        "nativeapi",
+        "path"
+      ]
+    },
+    {
       "name": "sembast_sqflite_common_test",
       "version": "0.5.0",
       "kind": "transitive",
@@ -5918,7 +5918,6 @@
       "level": 9,
       "dependencies": [
         "idb_shim",
-        "idb_shim_html_compat",
         "sembast",
         "sembast_test",
         "sembast_web"
@@ -5926,7 +5925,7 @@
     },
     {
       "name": "sqflite_common_ffi_web",
-      "version": "1.2.0",
+      "version": "1.3.1",
       "kind": "direct",
       "source": "hosted",
       "url": "https://github.com/tekartik/sqflite/tree/master/packages_web/sqflite_common_ffi_web",
@@ -5964,25 +5963,8 @@
       ]
     },
     {
-      "name": "sqflite_common_test",
-      "version": "0.5.0",
-      "kind": "transitive",
-      "source": "git",
-      "url": "https://github.com/tekartik/sqflite",
-      "gitPath": "sqflite_common_test",
-      "level": 9,
-      "dependencies": [
-        "path",
-        "pub_semver",
-        "sqflite_common",
-        "sqflite_common_ffi",
-        "synchronized",
-        "test"
-      ]
-    },
-    {
       "name": "sqflite_ffi",
-      "version": "0.1.1",
+      "version": "0.1.1+2",
       "kind": "transitive",
       "source": "hosted",
       "url": "https://github.com/tekartik/sqflite/tree/master/packages_flutter/sqflite_ffi",
@@ -5994,7 +5976,7 @@
     },
     {
       "name": "sqlite_async",
-      "version": "0.14.5",
+      "version": "0.14.8",
       "kind": "transitive",
       "source": "hosted",
       "url": "https://github.com/powersync-ja/sqlite_async.dart",
@@ -6007,6 +5989,20 @@
         "sqlite3_connection_pool",
         "sqlite3_web",
         "web"
+      ]
+    },
+    {
+      "name": "tekaly_file_download",
+      "version": "0.0.3",
+      "kind": "direct",
+      "source": "git",
+      "url": "https://github.com/tekartikprj/tekaly",
+      "gitPath": "flutter_packages/file_download",
+      "level": 9,
+      "dependencies": [
+        "flutter",
+        "tekaly_file_download_web",
+        "tekaly_file_picker_flutter"
       ]
     },
     {
@@ -6091,6 +6087,7 @@
       "level": 9,
       "dependencies": [
         "flutter",
+        "material_ui",
         "tekartik_app_common_utils",
         "tekartik_common_utils",
         "tekartik_lints_flutter"
@@ -6313,7 +6310,7 @@
     },
     {
       "name": "tekartik_firebase_auth",
-      "version": "0.9.2",
+      "version": "0.9.4",
       "kind": "transitive",
       "source": "git",
       "url": "https://github.com/tekartik/firebase_auth.dart",
@@ -6428,6 +6425,7 @@
         "google_sign_in",
         "google_sign_in_web",
         "googleapis_auth",
+        "material_ui",
         "tekartik_google_auth"
       ]
     },
@@ -6486,7 +6484,8 @@
       "level": 9,
       "dependencies": [
         "flutter",
-        "tekartik_app_common_utils"
+        "tekartik_app_common_utils",
+        "tekartik_common_utils"
       ]
     },
     {
@@ -6624,7 +6623,7 @@
     },
     {
       "name": "tekartik_prefs_test",
-      "version": "0.3.0",
+      "version": "0.4.0",
       "kind": "transitive",
       "source": "git",
       "url": "https://github.com/tekartik/prefs.dart",
@@ -6639,7 +6638,7 @@
     },
     {
       "name": "tekartik_sc",
-      "version": "0.10.5",
+      "version": "0.10.6",
       "kind": "direct",
       "source": "git",
       "url": "https://github.com/tekartik/sc.dart",
@@ -6658,17 +6657,19 @@
     },
     {
       "name": "tekartik_stripe_api",
-      "version": "1.0.2",
+      "version": "1.7.1",
       "kind": "transitive",
       "source": "git",
       "url": "https://github.com/alextekartik/http_apis.dart",
       "gitPath": "packages/stripe",
       "level": 9,
       "dependencies": [
+        "crypto",
         "cv",
         "http",
         "path",
         "process_run",
+        "tekartik_app_crypto",
         "tekartik_http"
       ]
     },
@@ -6810,6 +6811,7 @@
       "level": 10,
       "dependencies": [
         "flutter",
+        "material_ui",
         "tekartik_app_flutter_common_utils"
       ]
     },
@@ -6886,7 +6888,7 @@
     },
     {
       "name": "sqflite_common_ffi_async",
-      "version": "1.0.2",
+      "version": "1.0.5",
       "kind": "direct",
       "source": "hosted",
       "url": "https://github.com/tekartik/sqflite/tree/master/packages/sqflite_common_ffi_async",
@@ -6898,22 +6900,6 @@
         "sqflite_common_ffi",
         "sqlite3",
         "sqlite_async"
-      ]
-    },
-    {
-      "name": "tekaly_file_download_web",
-      "version": "0.1.1",
-      "kind": "transitive",
-      "source": "git",
-      "url": "https://github.com/tekartikprj/tekaly",
-      "gitPath": "packages/file_download_web",
-      "level": 10,
-      "dependencies": [
-        "path",
-        "pub_semver",
-        "tekartik_platform_browser",
-        "test",
-        "web"
       ]
     },
     {
@@ -6983,20 +6969,6 @@
       ]
     },
     {
-      "name": "tekartik_app_flutter_full_screen",
-      "version": "0.1.0",
-      "kind": "direct",
-      "source": "git",
-      "url": "https://github.com/tekartik/app_flutter_utils.dart",
-      "gitPath": "app_full_screen",
-      "level": 10,
-      "dependencies": [
-        "flutter",
-        "tekartik_browser_utils",
-        "window_manager"
-      ]
-    },
-    {
       "name": "tekartik_app_flutter_sqflite",
       "version": "0.6.1",
       "kind": "transitive",
@@ -7007,6 +6979,7 @@
       "dependencies": [
         "flutter",
         "path",
+        "path_provider",
         "process_run",
         "sqflite_common",
         "sqflite_common_ffi",
@@ -7088,7 +7061,9 @@
       "level": 10,
       "dependencies": [
         "collection",
+        "cupertino_ui",
         "flutter",
+        "material_ui",
         "path",
         "tekartik_app_flutter_bloc"
       ]
@@ -7367,7 +7342,7 @@
     },
     {
       "name": "tekartik_firebase_persistence",
-      "version": "0.2.0",
+      "version": "0.3.0",
       "kind": "transitive",
       "source": "git",
       "url": "https://github.com/tekartik/firebase.dart",
@@ -7452,6 +7427,7 @@
       "dependencies": [
         "firebase_ui_localizations",
         "flutter",
+        "material_ui",
         "tekartik_firebase_firestore"
       ]
     },
@@ -7514,24 +7490,11 @@
       "dependencies": [
         "cupertino_icons",
         "flutter",
+        "material_ui",
         "rxdart",
         "tekartik_app_bloc",
         "tekartik_app_common_utils",
         "tekartik_kiosk"
-      ]
-    },
-    {
-      "name": "tekartik_mdl_js",
-      "version": "0.5.0",
-      "kind": "transitive",
-      "source": "git",
-      "url": "https://github.com/tekartik/mdl_js.dart",
-      "level": 10,
-      "dependencies": [
-        "js",
-        "pub_semver",
-        "tekartik_browser_utils",
-        "tekartik_common_utils"
       ]
     },
     {
@@ -7581,7 +7544,7 @@
     },
     {
       "name": "tekartik_pubtest",
-      "version": "0.7.1",
+      "version": "0.7.2",
       "kind": "transitive",
       "source": "git",
       "url": "https://github.com/tekartik/pubtest.dart",
@@ -7622,8 +7585,26 @@
       ]
     },
     {
+      "name": "tekartik_test_menu_browser",
+      "version": "0.9.4",
+      "kind": "transitive",
+      "source": "git",
+      "url": "https://github.com/tekartik/test_menu.dart",
+      "gitPath": "test_menu_browser",
+      "level": 10,
+      "dependencies": [
+        "tekartik_browser_utils",
+        "tekartik_common_utils",
+        "tekartik_platform",
+        "tekartik_prefs_browser",
+        "tekartik_test_menu",
+        "tekartik_test_menu_io",
+        "web"
+      ]
+    },
+    {
       "name": "tekartik_test_menu_flutter",
-      "version": "1.1.0",
+      "version": "1.3.0",
       "kind": "direct",
       "source": "git",
       "url": "https://github.com/tekartik/test_menu_flutter",
@@ -7632,8 +7613,8 @@
       "dependencies": [
         "collection",
         "dev_build",
-        "dev_flutter_test",
         "flutter",
+        "material_ui",
         "synchronized",
         "tekartik_lints",
         "tekartik_prefs_flutter",
@@ -7653,6 +7634,53 @@
         "path",
         "process_run",
         "tekartik_deploy"
+      ]
+    },
+    {
+      "name": "window_manager",
+      "version": "0.7.1",
+      "kind": "transitive",
+      "source": "hosted",
+      "url": "https://github.com/leanflutter/window_manager",
+      "level": 10,
+      "dependencies": [
+        "ffi",
+        "flutter",
+        "material_ui",
+        "nativeapi",
+        "nativeapi_flutter"
+      ]
+    },
+    {
+      "name": "dev_flutter_test",
+      "version": "0.3.0",
+      "kind": "direct",
+      "source": "git",
+      "url": "https://github.com/tekartik/dev_flutter_test",
+      "gitPath": "dev_flutter_test",
+      "level": 11,
+      "dependencies": [
+        "dev_test",
+        "flutter",
+        "flutter_test",
+        "meta",
+        "tekartik_test_menu_flutter"
+      ]
+    },
+    {
+      "name": "festenao_markdown",
+      "version": "0.1.0",
+      "kind": "direct",
+      "source": "git",
+      "url": "https://github.com/tekaly/festenao",
+      "gitPath": "packages_flutter/festenao_markdown",
+      "level": 11,
+      "dependencies": [
+        "festenao_theme",
+        "flutter",
+        "flutter_markdown_plus",
+        "markdown",
+        "material_ui"
       ]
     },
     {
@@ -7701,6 +7729,19 @@
       ]
     },
     {
+      "name": "firebase_ui_oauth_apple",
+      "version": "2.1.1",
+      "kind": "transitive",
+      "source": "hosted",
+      "url": "https://github.com/firebase/FirebaseUI-Flutter/tree/master/packages/firebase_ui_oauth_apple",
+      "level": 11,
+      "dependencies": [
+        "firebase_auth",
+        "firebase_ui_oauth",
+        "flutter"
+      ]
+    },
+    {
       "name": "firebase_ui_oauth_google",
       "version": "2.1.1",
       "kind": "transitive",
@@ -7730,20 +7771,6 @@
       ]
     },
     {
-      "name": "tekaly_file_download",
-      "version": "0.0.3",
-      "kind": "direct",
-      "source": "git",
-      "url": "https://github.com/tekartikprj/tekaly",
-      "gitPath": "flutter_packages/file_download",
-      "level": 11,
-      "dependencies": [
-        "flutter",
-        "tekaly_file_download_web",
-        "tekaly_file_picker_flutter"
-      ]
-    },
-    {
       "name": "tekaly_media_cache",
       "version": "1.0.0",
       "kind": "transitive",
@@ -7752,6 +7779,7 @@
       "gitPath": "packages/tekaly_media_cache",
       "level": 11,
       "dependencies": [
+        "crypto",
         "fs_shim",
         "path",
         "sembast",
@@ -7775,6 +7803,23 @@
         "tekartik_common_utils",
         "tekartik_firebase_firestore",
         "tekartik_firebase_firestore_sembast"
+      ]
+    },
+    {
+      "name": "tekartik_app_dev_menu",
+      "version": "0.6.1",
+      "kind": "transitive",
+      "source": "git",
+      "url": "https://github.com/tekartik/app_common_utils.dart",
+      "gitPath": "app_dev_menu",
+      "level": 11,
+      "dependencies": [
+        "process_run",
+        "tekartik_common_utils",
+        "tekartik_test_menu",
+        "tekartik_test_menu_browser",
+        "tekartik_test_menu_io",
+        "test"
       ]
     },
     {
@@ -7817,6 +7862,20 @@
       ]
     },
     {
+      "name": "tekartik_app_flutter_window",
+      "version": "0.1.3",
+      "kind": "transitive",
+      "source": "git",
+      "url": "https://github.com/tekartik/app_flutter_utils.dart",
+      "gitPath": "app_window",
+      "level": 11,
+      "dependencies": [
+        "flutter",
+        "tekartik_prefs",
+        "window_manager"
+      ]
+    },
+    {
       "name": "tekartik_app_image_web",
       "version": "0.1.0",
       "kind": "transitive",
@@ -7827,6 +7886,7 @@
       "dependencies": [
         "tekartik_app_http",
         "tekartik_app_image",
+        "tekartik_app_image_webp",
         "tekartik_common_utils",
         "web"
       ]
@@ -7968,7 +8028,7 @@
     },
     {
       "name": "tekartik_firebase_auth_rest",
-      "version": "0.9.3",
+      "version": "0.9.5",
       "kind": "transitive",
       "source": "git",
       "url": "https://github.com/tekartik/firebase_rest.dart",
@@ -8154,6 +8214,7 @@
         "googleapis",
         "googleapis_auth",
         "http",
+        "process_run",
         "tekartik_firebase_persistence",
         "tekartik_google_auth",
         "tekartik_prefs"
@@ -8231,7 +8292,6 @@
       "level": 11,
       "dependencies": [
         "cupertino_icons",
-        "cv",
         "flutter",
         "path_provider",
         "sqflite",
@@ -8240,7 +8300,7 @@
         "tekartik_app_flutter_sqflite",
         "tekartik_app_platform",
         "tekartik_app_roboto",
-        "tekartik_common_utils"
+        "tekartik_notepad_sqflite_common"
       ]
     },
     {
@@ -8269,6 +8329,7 @@
       "level": 11,
       "dependencies": [
         "flutter",
+        "material_ui",
         "tekartik_camera_web",
         "tekartik_js_qr",
         "tekartik_lints_flutter",
@@ -8293,21 +8354,17 @@
       ]
     },
     {
-      "name": "tekartik_test_menu_browser",
-      "version": "0.9.1",
+      "name": "tekartik_tone_js",
+      "version": "0.7.0",
       "kind": "transitive",
       "source": "git",
-      "url": "https://github.com/tekartik/test_menu.dart",
-      "gitPath": "test_menu_browser",
+      "url": "https://github.com/tekartik/tone_js.dart",
       "level": 11,
       "dependencies": [
+        "synchronized",
         "tekartik_browser_utils",
         "tekartik_common_utils",
-        "tekartik_mdl_js",
-        "tekartik_platform_browser",
-        "tekartik_prefs_browser",
-        "tekartik_test_menu",
-        "tekartik_test_menu_io",
+        "tekartik_test_menu_browser",
         "web"
       ]
     },
@@ -8334,6 +8391,24 @@
         "source_gen",
         "stack_trace",
         "yaml_edit"
+      ]
+    },
+    {
+      "name": "sembast_dev_menu",
+      "version": "1.0.0",
+      "kind": "transitive",
+      "source": "git",
+      "url": "https://github.com/tekartik/sembast_flutter_more.dart",
+      "gitPath": "example/sembast_dev_menu",
+      "level": 12,
+      "dependencies": [
+        "dev_test",
+        "path",
+        "sembast",
+        "sembast_web",
+        "tekartik_app_cv_sembast",
+        "tekartik_app_dev_menu",
+        "tekartik_app_sembast"
       ]
     },
     {
@@ -8413,6 +8488,28 @@
       ]
     },
     {
+      "name": "tekartik_android_utils",
+      "version": "0.6.8",
+      "kind": "transitive",
+      "source": "git",
+      "url": "https://github.com/tekartik/android_utils.dart",
+      "level": 12,
+      "dependencies": [
+        "args",
+        "dev_build",
+        "fs_shim",
+        "glob",
+        "intl",
+        "path",
+        "process_run",
+        "tekartik_app_dev_menu",
+        "tekartik_cmd_tools",
+        "tekartik_common_utils",
+        "tekartik_io_utils",
+        "xml"
+      ]
+    },
+    {
       "name": "tekartik_app_common_prefs",
       "version": "0.4.2",
       "kind": "transitive",
@@ -8433,20 +8530,31 @@
       ]
     },
     {
-      "name": "tekartik_app_dev_menu",
-      "version": "0.6.1",
-      "kind": "transitive",
+      "name": "tekartik_app_dev_menu_flutter",
+      "version": "0.0.1",
+      "kind": "direct",
       "source": "git",
-      "url": "https://github.com/tekartik/app_common_utils.dart",
+      "url": "https://github.com/tekartik/app_flutter_utils.dart",
       "gitPath": "app_dev_menu",
       "level": 12,
       "dependencies": [
-        "process_run",
-        "tekartik_common_utils",
-        "tekartik_test_menu",
-        "tekartik_test_menu_browser",
-        "tekartik_test_menu_io",
-        "test"
+        "flutter",
+        "tekartik_app_dev_menu",
+        "tekartik_test_menu_flutter"
+      ]
+    },
+    {
+      "name": "tekartik_app_flutter_full_screen",
+      "version": "0.1.2",
+      "kind": "direct",
+      "source": "git",
+      "url": "https://github.com/tekartik/app_flutter_utils.dart",
+      "gitPath": "app_full_screen",
+      "level": 12,
+      "dependencies": [
+        "flutter",
+        "tekartik_app_flutter_window",
+        "tekartik_browser_utils"
       ]
     },
     {
@@ -8460,6 +8568,7 @@
       "dependencies": [
         "cv",
         "flutter",
+        "material_ui",
         "rxdart",
         "tekartik_app_flutter_common_utils",
         "tekartik_app_rx_bloc_flutter",
@@ -8468,7 +8577,7 @@
     },
     {
       "name": "tekartik_app_pick_crop_image_flutter",
-      "version": "0.3.0",
+      "version": "0.3.1",
       "kind": "direct",
       "source": "git",
       "url": "https://github.com/tekartik/app_image.dart",
@@ -8480,10 +8589,12 @@
         "flutter",
         "image",
         "image_picker",
+        "material_ui",
         "tekaly_file_download",
         "tekaly_file_picker_flutter",
         "tekartik_app_image_web",
         "tekartik_app_platform",
+        "tekartik_camera_web",
         "web"
       ]
     },
@@ -8549,6 +8660,27 @@
       ]
     },
     {
+      "name": "tekartik_firebase_auth_test",
+      "version": "0.9.0",
+      "kind": "transitive",
+      "source": "git",
+      "url": "https://github.com/tekartik/firebase_auth.dart",
+      "gitPath": "auth_test",
+      "level": 12,
+      "dependencies": [
+        "meta",
+        "path",
+        "tekartik_app_dev_menu",
+        "tekartik_common_utils",
+        "tekartik_firebase",
+        "tekartik_firebase_auth",
+        "tekartik_firebase_local",
+        "test",
+        "uuid",
+        "version"
+      ]
+    },
+    {
       "name": "tekartik_firebase_firestore_rest",
       "version": "0.8.6",
       "kind": "transitive",
@@ -8593,6 +8725,25 @@
         "tekartik_firebase_local",
         "tekartik_firebase_sim",
         "tekartik_web_socket_io"
+      ]
+    },
+    {
+      "name": "tekartik_firebase_firestore_test",
+      "version": "0.8.2",
+      "kind": "transitive",
+      "source": "git",
+      "url": "https://github.com/tekartik/firebase_firestore.dart",
+      "gitPath": "firestore_test",
+      "level": 12,
+      "dependencies": [
+        "collection",
+        "dev_test",
+        "path",
+        "tekartik_app_dev_menu",
+        "tekartik_common_utils",
+        "tekartik_firebase",
+        "tekartik_firebase_firestore",
+        "uuid"
       ]
     },
     {
@@ -8678,6 +8829,53 @@
       ]
     },
     {
+      "name": "tekartik_firebase_storage_test",
+      "version": "0.4.1",
+      "kind": "transitive",
+      "source": "git",
+      "url": "https://github.com/tekartik/firebase_storage.dart",
+      "gitPath": "storage_test",
+      "level": 12,
+      "dependencies": [
+        "dev_test",
+        "path",
+        "tekartik_app_dev_menu",
+        "tekartik_firebase_storage",
+        "uuid"
+      ]
+    },
+    {
+      "name": "tekartik_firebase_test",
+      "version": "0.8.0",
+      "kind": "transitive",
+      "source": "git",
+      "url": "https://github.com/tekartik/firebase.dart",
+      "gitPath": "firebase_test",
+      "level": 12,
+      "dependencies": [
+        "process_run",
+        "tekartik_app_dev_menu",
+        "tekartik_firebase",
+        "test",
+        "uuid"
+      ]
+    },
+    {
+      "name": "tekartik_google_auth_test",
+      "version": "0.1.0",
+      "kind": "transitive",
+      "source": "git",
+      "url": "https://github.com/tekartik/google_auth.dart",
+      "gitPath": "google_auth_test",
+      "level": 12,
+      "dependencies": [
+        "tekartik_app_dev_menu",
+        "tekartik_common_utils",
+        "tekartik_google_auth",
+        "test"
+      ]
+    },
+    {
       "name": "tekartik_http_node",
       "version": "0.6.0",
       "kind": "transitive",
@@ -8686,7 +8884,6 @@
       "gitPath": "http_node",
       "level": 12,
       "dependencies": [
-        "fetch_client",
         "http",
         "meta",
         "tekartik_common_utils",
@@ -8694,6 +8891,26 @@
         "tekartik_fs_node",
         "tekartik_http",
         "tekartik_http_io"
+      ]
+    },
+    {
+      "name": "tekartik_idb_playground",
+      "version": "1.0.0",
+      "kind": "transitive",
+      "source": "git",
+      "url": "https://github.com/tekartik/idb_shim_more.dart",
+      "gitPath": "packages/idb_playground",
+      "level": 12,
+      "dependencies": [
+        "idb_shim",
+        "idb_sqflite",
+        "idb_test",
+        "path",
+        "sembast",
+        "sqflite_common_ffi",
+        "tekartik_app_cv_sdb",
+        "tekartik_app_dev_menu",
+        "web"
       ]
     },
     {
@@ -8724,6 +8941,7 @@
         "cupertino_icons",
         "flutter",
         "idb_shim",
+        "material_ui",
         "rxdart",
         "sqflite",
         "tekartik_app_flutter_idb",
@@ -8745,6 +8963,7 @@
         "cupertino_icons",
         "flutter",
         "idb_shim",
+        "material_ui",
         "rxdart",
         "sqflite",
         "tekaly_assets",
@@ -8768,6 +8987,7 @@
         "cupertino_icons",
         "cv",
         "flutter",
+        "material_ui",
         "path",
         "path_provider",
         "sembast",
@@ -8777,6 +8997,63 @@
         "tekartik_app_platform",
         "tekartik_app_roboto",
         "tekartik_common_utils"
+      ]
+    },
+    {
+      "name": "tekartik_prj_tktools",
+      "version": "1.0.2",
+      "kind": "direct",
+      "source": "git",
+      "url": "https://github.com/tekartikprj/tktools.git",
+      "gitPath": "packages/prj_tktools",
+      "level": 12,
+      "dependencies": [
+        "args",
+        "cli_util",
+        "collection",
+        "cv",
+        "dev_build",
+        "fs_shim",
+        "glob",
+        "http",
+        "path",
+        "pool",
+        "process_run",
+        "pub_semver",
+        "sembast",
+        "source_span",
+        "synchronized",
+        "tekartik_app_crypto",
+        "tekartik_app_cv_sdb",
+        "tekartik_app_cv_sembast",
+        "tekartik_app_dev_menu",
+        "tekartik_app_dock",
+        "tekartik_app_text",
+        "tekartik_common_utils",
+        "tekartik_mustache",
+        "tekartik_prefs",
+        "tekartik_prefs_sembast",
+        "tekartik_pub",
+        "tekartik_sc",
+        "tekartik_test_menu_io",
+        "yaml",
+        "yaml_edit"
+      ]
+    },
+    {
+      "name": "tekartik_rpc_test",
+      "version": "1.0.0",
+      "kind": "transitive",
+      "source": "git",
+      "url": "https://github.com/tekartik/rpc.dart",
+      "gitPath": "packages/rpc_test",
+      "level": 12,
+      "dependencies": [
+        "dev_build",
+        "dev_test",
+        "tekartik_app_dev_menu",
+        "tekartik_rpc",
+        "tekartik_web_socket"
       ]
     },
     {
@@ -8793,22 +9070,6 @@
         "tekartik_app_platform",
         "tekartik_common_utils",
         "tekartik_test_menu_flutter"
-      ]
-    },
-    {
-      "name": "tekartik_tone_js",
-      "version": "0.7.0",
-      "kind": "transitive",
-      "source": "git",
-      "url": "https://github.com/tekartik/tone_js.dart",
-      "level": 12,
-      "dependencies": [
-        "js",
-        "synchronized",
-        "tekartik_browser_utils",
-        "tekartik_common_utils",
-        "tekartik_test_menu_browser",
-        "web"
       ]
     },
     {
@@ -8830,24 +9091,6 @@
       ]
     },
     {
-      "name": "sembast_dev_menu",
-      "version": "1.0.0",
-      "kind": "transitive",
-      "source": "git",
-      "url": "https://github.com/tekartik/sembast_flutter_more.dart",
-      "gitPath": "example/sembast_dev_menu",
-      "level": 13,
-      "dependencies": [
-        "dev_test",
-        "path",
-        "sembast",
-        "sembast_web",
-        "tekartik_app_cv_sembast",
-        "tekartik_app_dev_menu",
-        "tekartik_app_sembast"
-      ]
-    },
-    {
       "name": "tekaly_firestore_explorer",
       "version": "0.2.1",
       "kind": "direct",
@@ -8858,6 +9101,7 @@
       "dependencies": [
         "cv",
         "flutter",
+        "material_ui",
         "rxdart",
         "tekartik_app_cv_firestore",
         "tekartik_app_flutter_widget",
@@ -9008,42 +9252,6 @@
       ]
     },
     {
-      "name": "tekartik_android_utils",
-      "version": "0.6.7",
-      "kind": "transitive",
-      "source": "git",
-      "url": "https://github.com/tekartik/android_utils.dart",
-      "level": 13,
-      "dependencies": [
-        "args",
-        "dev_build",
-        "fs_shim",
-        "glob",
-        "intl",
-        "path",
-        "process_run",
-        "tekartik_app_dev_menu",
-        "tekartik_cmd_tools",
-        "tekartik_common_utils",
-        "tekartik_io_utils",
-        "xml"
-      ]
-    },
-    {
-      "name": "tekartik_app_dev_menu_flutter",
-      "version": "0.0.1",
-      "kind": "direct",
-      "source": "git",
-      "url": "https://github.com/tekartik/app_flutter_utils.dart",
-      "gitPath": "app_dev_menu",
-      "level": 13,
-      "dependencies": [
-        "flutter",
-        "tekartik_app_dev_menu",
-        "tekartik_test_menu_flutter"
-      ]
-    },
-    {
       "name": "tekartik_app_roboto_test_app_lib",
       "version": "0.0.1",
       "kind": "transitive",
@@ -9053,6 +9261,7 @@
       "level": 13,
       "dependencies": [
         "flutter",
+        "material_ui",
         "tekartik_app_flutter_common_utils",
         "tekartik_app_flutter_widget",
         "tekartik_app_image_flutter",
@@ -9060,6 +9269,47 @@
         "tekartik_app_roboto",
         "tekartik_common_utils",
         "tekartik_test_menu_flutter"
+      ]
+    },
+    {
+      "name": "tekartik_common_build",
+      "version": "1.0.2+1",
+      "kind": "transitive",
+      "source": "git",
+      "url": "https://github.com/tekartik/app_build.dart",
+      "gitPath": "packages/common_build",
+      "level": 13,
+      "dependencies": [
+        "args",
+        "dev_build",
+        "fs_shim",
+        "meta",
+        "path",
+        "process_run",
+        "pub_semver",
+        "tekartik_app_io_launcher",
+        "tekartik_prj_tktools"
+      ]
+    },
+    {
+      "name": "tekartik_firebase_admin_sdk_test",
+      "version": "1.0.0",
+      "kind": "transitive",
+      "source": "git",
+      "url": "https://github.com/tekartik/firebase_admin_sdk.dart",
+      "gitPath": "firebase_admin_sdk_test",
+      "level": 13,
+      "dependencies": [
+        "firebase_admin_sdk",
+        "path",
+        "tekartik_firebase",
+        "tekartik_firebase_admin_sdk",
+        "tekartik_firebase_auth",
+        "tekartik_firebase_auth_test",
+        "tekartik_firebase_firestore",
+        "tekartik_firebase_firestore_test",
+        "tekartik_firebase_storage_test",
+        "tekartik_firebase_test"
       ]
     },
     {
@@ -9077,27 +9327,6 @@
         "tekartik_firebase_auth_local",
         "tekartik_firebase_node",
         "uuid"
-      ]
-    },
-    {
-      "name": "tekartik_firebase_auth_test",
-      "version": "0.9.0",
-      "kind": "transitive",
-      "source": "git",
-      "url": "https://github.com/tekartik/firebase_auth.dart",
-      "gitPath": "auth_test",
-      "level": 13,
-      "dependencies": [
-        "meta",
-        "path",
-        "tekartik_app_dev_menu",
-        "tekartik_common_utils",
-        "tekartik_firebase",
-        "tekartik_firebase_auth",
-        "tekartik_firebase_local",
-        "test",
-        "uuid",
-        "version"
       ]
     },
     {
@@ -9137,25 +9366,6 @@
       ]
     },
     {
-      "name": "tekartik_firebase_firestore_test",
-      "version": "0.8.2",
-      "kind": "transitive",
-      "source": "git",
-      "url": "https://github.com/tekartik/firebase_firestore.dart",
-      "gitPath": "firestore_test",
-      "level": 13,
-      "dependencies": [
-        "collection",
-        "dev_test",
-        "path",
-        "tekartik_app_dev_menu",
-        "tekartik_common_utils",
-        "tekartik_firebase",
-        "tekartik_firebase_firestore",
-        "uuid"
-      ]
-    },
-    {
       "name": "tekartik_firebase_functions_admin_sdk",
       "version": "1.0.0",
       "kind": "transitive",
@@ -9171,7 +9381,8 @@
         "tekartik_firebase_admin_sdk",
         "tekartik_firebase_functions",
         "tekartik_firebase_functions_http",
-        "tekartik_http"
+        "tekartik_http",
+        "tekartik_platform_io"
       ]
     },
     {
@@ -9236,40 +9447,31 @@
       ]
     },
     {
-      "name": "tekartik_firebase_storage_test",
-      "version": "0.4.1",
+      "name": "tekartik_firebase_storage_node",
+      "version": "0.4.2+1",
       "kind": "transitive",
       "source": "git",
-      "url": "https://github.com/tekartik/firebase_storage.dart",
-      "gitPath": "storage_test",
+      "url": "https://github.com/tekartik/firebase_node.dart",
+      "gitPath": "storage_node",
       "level": 13,
       "dependencies": [
-        "dev_test",
+        "collection",
         "path",
-        "tekartik_app_dev_menu",
-        "tekartik_firebase_storage",
-        "uuid"
-      ]
-    },
-    {
-      "name": "tekartik_firebase_test",
-      "version": "0.8.0",
-      "kind": "transitive",
-      "source": "git",
-      "url": "https://github.com/tekartik/firebase.dart",
-      "gitPath": "firebase_test",
-      "level": 13,
-      "dependencies": [
-        "process_run",
-        "tekartik_app_dev_menu",
+        "sembast",
+        "tekartik_app_node_utils",
+        "tekartik_core_node",
         "tekartik_firebase",
-        "test",
+        "tekartik_firebase_node",
+        "tekartik_firebase_storage",
+        "tekartik_firebase_storage_fs",
+        "tekartik_firebase_storage_test",
+        "tekartik_js_utils_interop",
         "uuid"
       ]
     },
     {
       "name": "tekartik_firebase_ui_auth",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "kind": "direct",
       "source": "git",
       "url": "https://github.com/tekartik/firebase_ui.dart",
@@ -9278,6 +9480,8 @@
       "dependencies": [
         "flutter",
         "flutter_localizations",
+        "intl",
+        "material_ui",
         "rxdart",
         "tekartik_app_flutter_bloc",
         "tekartik_app_flutter_widget",
@@ -9293,38 +9497,54 @@
       ]
     },
     {
-      "name": "tekartik_google_auth_test",
-      "version": "0.1.0",
+      "name": "tekartik_full_screen_test_app_lib",
+      "version": "0.0.1",
       "kind": "transitive",
       "source": "git",
-      "url": "https://github.com/tekartik/google_auth.dart",
-      "gitPath": "google_auth_test",
+      "url": "https://github.com/tekartik/app_flutter_utils.dart",
+      "gitPath": "example/full_screen_test_app_lib",
       "level": 13,
       "dependencies": [
-        "tekartik_app_dev_menu",
-        "tekartik_common_utils",
-        "tekartik_google_auth",
-        "test"
+        "flutter",
+        "material_ui",
+        "tekartik_app_dev_menu_flutter",
+        "tekartik_app_flutter_full_screen",
+        "tekartik_app_platform"
       ]
     },
     {
-      "name": "tekartik_idb_playground",
-      "version": "1.0.0",
+      "name": "tekartik_image_test_app_lib",
+      "version": "0.0.1",
       "kind": "transitive",
       "source": "git",
-      "url": "https://github.com/tekartik/idb_shim_more.dart",
-      "gitPath": "packages/idb_playground",
+      "url": "https://github.com/tekartik/app_flutter_utils.dart",
+      "gitPath": "example/image_test_app_lib",
       "level": 13,
       "dependencies": [
-        "idb_shim",
-        "idb_sqflite",
-        "idb_test",
-        "path",
-        "sembast",
-        "sqflite_common_ffi",
-        "tekartik_app_cv_sdb",
-        "tekartik_app_dev_menu",
-        "web"
+        "flutter",
+        "material_ui",
+        "tekartik_app_dev_menu_flutter",
+        "tekartik_app_flutter_common_utils",
+        "tekartik_app_flutter_widget",
+        "tekartik_app_image_flutter",
+        "tekartik_app_platform",
+        "tekartik_common_utils"
+      ]
+    },
+    {
+      "name": "tekartik_list_view_test_app_lib",
+      "version": "0.0.1",
+      "kind": "transitive",
+      "source": "git",
+      "url": "https://github.com/tekartik/app_flutter_utils.dart",
+      "gitPath": "example/list_view_test_app_lib",
+      "level": 13,
+      "dependencies": [
+        "flutter",
+        "material_ui",
+        "tekartik_app_dev_menu_flutter",
+        "tekartik_app_list_view_flutter",
+        "tekartik_app_platform"
       ]
     },
     {
@@ -9337,6 +9557,7 @@
       "level": 13,
       "dependencies": [
         "flutter",
+        "material_ui",
         "tekartik_app_flutter_widget",
         "tekartik_app_navigator_flutter",
         "tekartik_lints_flutter",
@@ -9344,56 +9565,57 @@
       ]
     },
     {
-      "name": "tekartik_prj_tktools",
-      "version": "1.0.2",
-      "kind": "direct",
+      "name": "tekartik_playstore_publish",
+      "version": "0.2.0",
+      "kind": "transitive",
       "source": "git",
-      "url": "https://github.com/tekartikprj/tktools.git",
-      "gitPath": "packages/prj_tktools",
+      "url": "https://github.com/tekartik/app_build.dart",
+      "gitPath": "packages/playstore_publish",
       "level": 13,
       "dependencies": [
         "args",
-        "cli_util",
-        "collection",
-        "cv",
-        "dev_build",
-        "fs_shim",
-        "http",
+        "googleapis",
+        "googleapis_auth",
         "path",
         "process_run",
-        "sembast",
-        "source_span",
-        "tekartik_app_crypto",
-        "tekartik_app_cv_sdb",
-        "tekartik_app_cv_sembast",
-        "tekartik_app_dev_menu",
-        "tekartik_app_dock",
-        "tekartik_app_text",
-        "tekartik_common_utils",
-        "tekartik_mustache",
-        "tekartik_prefs",
-        "tekartik_prefs_sembast",
-        "tekartik_pub",
-        "tekartik_sc",
-        "tekartik_test_menu_io",
-        "yaml",
-        "yaml_edit"
+        "tekartik_android_utils",
+        "tekartik_io_auth_utils"
       ]
     },
     {
-      "name": "tekartik_rpc_test",
-      "version": "1.0.0",
+      "name": "tekartik_sdb_ui_test_app_lib",
+      "version": "0.0.1",
       "kind": "transitive",
       "source": "git",
-      "url": "https://github.com/tekartik/rpc.dart",
-      "gitPath": "packages/rpc_test",
+      "url": "https://github.com/tekartik/app_flutter_utils.dart",
+      "gitPath": "example/sdb_ui_test_app_lib",
       "level": 13,
       "dependencies": [
-        "dev_build",
-        "dev_test",
-        "tekartik_app_dev_menu",
-        "tekartik_rpc",
-        "tekartik_web_socket"
+        "flutter",
+        "material_ui",
+        "tekartik_app_dev_menu_flutter",
+        "tekartik_app_flutter_idb",
+        "tekartik_app_platform",
+        "tekartik_app_sdb_ui_flutter"
+      ]
+    },
+    {
+      "name": "tekartik_widget_test_app_lib",
+      "version": "0.0.1",
+      "kind": "transitive",
+      "source": "git",
+      "url": "https://github.com/tekartik/app_flutter_utils.dart",
+      "gitPath": "example/widget_test_app_lib",
+      "level": 13,
+      "dependencies": [
+        "cv",
+        "flutter",
+        "material_ui",
+        "tekartik_app_dev_menu_flutter",
+        "tekartik_app_flutter_common_utils",
+        "tekartik_app_flutter_widget",
+        "tekartik_app_platform",
+        "tekartik_common_utils"
       ]
     },
     {
@@ -9442,8 +9664,34 @@
         "cupertino_icons",
         "cv",
         "flutter",
+        "material_ui",
         "tekaly_firestore_explorer",
         "tekartik_firebase_firestore_sembast"
+      ]
+    },
+    {
+      "name": "tekaly_sdb_synced_media",
+      "version": "0.1.0",
+      "kind": "transitive",
+      "source": "git",
+      "url": "https://github.com/tekartikprj/tekaly",
+      "gitPath": "packages/sdb_synced_media",
+      "level": 14,
+      "dependencies": [
+        "cv",
+        "fs_shim",
+        "idb_shim",
+        "meta",
+        "path",
+        "synchronized",
+        "tekaly_sdb_synced",
+        "tekaly_synced_db_common",
+        "tekartik_app_cv_sdb",
+        "tekartik_app_media",
+        "tekartik_app_text",
+        "tekartik_common_utils",
+        "tekartik_firebase_storage",
+        "uuid"
       ]
     },
     {
@@ -9487,57 +9735,103 @@
       ]
     },
     {
-      "name": "tekartik_common_build",
-      "version": "1.0.2+1",
-      "kind": "transitive",
+      "name": "tekartik_app_flutter_utils_test_app",
+      "version": "1.0.0+1",
+      "kind": "direct",
       "source": "git",
-      "url": "https://github.com/tekartik/app_build.dart",
-      "gitPath": "packages/common_build",
+      "url": "https://github.com/tekartik/app_flutter_utils.dart",
+      "gitPath": "example/test_app",
       "level": 14,
       "dependencies": [
-        "args",
-        "dev_build",
-        "fs_shim",
-        "meta",
-        "path",
-        "process_run",
-        "pub_semver",
-        "tekartik_prj_tktools"
+        "cupertino_icons",
+        "flutter",
+        "sqflite_common_ffi_web",
+        "tekartik_app_dev_menu_flutter",
+        "tekartik_app_flutter_common_web_utils",
+        "tekartik_app_flutter_sqflite",
+        "tekartik_app_plugin_test_app_lib",
+        "tekartik_app_roboto",
+        "tekartik_app_roboto_test_app_lib",
+        "tekartik_common_test_app_lib",
+        "tekartik_common_web_test_app_lib",
+        "tekartik_fs_test_app_lib",
+        "tekartik_full_screen_test_app_lib",
+        "tekartik_idb_test_app_lib",
+        "tekartik_image_test_app_lib",
+        "tekartik_list_view_test_app_lib",
+        "tekartik_navigator_test_app_lib",
+        "tekartik_prefs_test_app_lib",
+        "tekartik_sdb_ui_test_app_lib",
+        "tekartik_sembast_test_app_lib",
+        "tekartik_sqflite_test_app_lib",
+        "tekartik_test_menu_flutter",
+        "tekartik_widget_test_app_lib"
       ]
     },
     {
-      "name": "tekartik_firebase_admin_sdk_test",
-      "version": "1.0.0",
+      "name": "tekartik_app_node_build",
+      "version": "0.3.7",
       "kind": "transitive",
       "source": "git",
-      "url": "https://github.com/tekartik/firebase_admin_sdk.dart",
-      "gitPath": "firebase_admin_sdk_test",
+      "url": "https://github.com/tekartik/app_node_utils.dart",
+      "gitPath": "app_build",
       "level": 14,
       "dependencies": [
-        "firebase_admin_sdk",
+        "build_runner",
+        "build_web_compilers",
+        "dev_build",
         "path",
-        "tekartik_firebase",
-        "tekartik_firebase_admin_sdk",
-        "tekartik_firebase_auth",
-        "tekartik_firebase_auth_test",
-        "tekartik_firebase_firestore",
-        "tekartik_firebase_firestore_test",
-        "tekartik_firebase_storage_test",
-        "tekartik_firebase_test"
+        "process_run",
+        "pub_semver",
+        "tekartik_build_node",
+        "tekartik_common_build",
+        "tekartik_common_utils",
+        "test"
+      ]
+    },
+    {
+      "name": "tekartik_build_flutter",
+      "version": "1.0.5",
+      "kind": "transitive",
+      "source": "git",
+      "url": "https://github.com/tekartik/build_flutter.dart",
+      "gitPath": "packages/build_flutter",
+      "level": 14,
+      "dependencies": [
+        "args",
+        "collection",
+        "cv",
+        "dev_build",
+        "fs_shim",
+        "path",
+        "process_run",
+        "tekartik_android_utils",
+        "tekartik_app_io_platform",
+        "tekartik_appstore_publish",
+        "tekartik_built_flutter",
+        "tekartik_common_build",
+        "tekartik_common_utils",
+        "tekartik_lints_flutter",
+        "tekartik_playstore_publish",
+        "tekartik_prj_tktools",
+        "xml"
       ]
     },
     {
       "name": "tekartik_firebase_flutter_ui_auth",
-      "version": "0.2.0",
+      "version": "0.2.3",
       "kind": "direct",
       "source": "git",
       "url": "https://github.com/tekartik/firebase_ui.dart",
       "gitPath": "packages/firebase_flutter_ui_auth",
       "level": 14,
       "dependencies": [
+        "firebase_auth",
         "firebase_ui_auth",
+        "firebase_ui_oauth_apple",
         "firebase_ui_oauth_google",
         "flutter",
+        "material_ui",
         "rxdart",
         "tekartik_app_flutter_bloc",
         "tekartik_app_flutter_widget",
@@ -9634,125 +9928,43 @@
       ]
     },
     {
-      "name": "tekartik_firebase_storage_node",
-      "version": "0.4.2+1",
+      "name": "tekartik_firebase_tools_common",
+      "version": "0.1.9",
       "kind": "transitive",
       "source": "git",
-      "url": "https://github.com/tekartik/firebase_node.dart",
-      "gitPath": "storage_node",
-      "level": 14,
-      "dependencies": [
-        "collection",
-        "path",
-        "sembast",
-        "tekartik_app_node_utils",
-        "tekartik_core_node",
-        "tekartik_firebase",
-        "tekartik_firebase_node",
-        "tekartik_firebase_storage",
-        "tekartik_firebase_storage_fs",
-        "tekartik_firebase_storage_test",
-        "tekartik_js_utils_interop",
-        "uuid"
-      ]
-    },
-    {
-      "name": "tekartik_full_screen_test_app_lib",
-      "version": "0.0.1",
-      "kind": "transitive",
-      "source": "git",
-      "url": "https://github.com/tekartik/app_flutter_utils.dart",
-      "gitPath": "example/full_screen_test_app_lib",
-      "level": 14,
-      "dependencies": [
-        "flutter",
-        "tekartik_app_dev_menu_flutter",
-        "tekartik_app_flutter_full_screen",
-        "tekartik_app_platform"
-      ]
-    },
-    {
-      "name": "tekartik_image_test_app_lib",
-      "version": "0.0.1",
-      "kind": "transitive",
-      "source": "git",
-      "url": "https://github.com/tekartik/app_flutter_utils.dart",
-      "gitPath": "example/image_test_app_lib",
-      "level": 14,
-      "dependencies": [
-        "flutter",
-        "tekartik_app_dev_menu_flutter",
-        "tekartik_app_flutter_common_utils",
-        "tekartik_app_flutter_widget",
-        "tekartik_app_image_flutter",
-        "tekartik_app_platform",
-        "tekartik_common_utils"
-      ]
-    },
-    {
-      "name": "tekartik_list_view_test_app_lib",
-      "version": "0.0.1",
-      "kind": "transitive",
-      "source": "git",
-      "url": "https://github.com/tekartik/app_flutter_utils.dart",
-      "gitPath": "example/list_view_test_app_lib",
-      "level": 14,
-      "dependencies": [
-        "flutter",
-        "tekartik_app_dev_menu_flutter",
-        "tekartik_app_list_view_flutter",
-        "tekartik_app_platform"
-      ]
-    },
-    {
-      "name": "tekartik_playstore_publish",
-      "version": "0.2.0",
-      "kind": "transitive",
-      "source": "git",
-      "url": "https://github.com/tekartik/app_build.dart",
-      "gitPath": "packages/playstore_publish",
-      "level": 14,
-      "dependencies": [
-        "args",
-        "googleapis",
-        "googleapis_auth",
-        "path",
-        "process_run",
-        "tekartik_android_utils",
-        "tekartik_io_auth_utils"
-      ]
-    },
-    {
-      "name": "tekartik_sdb_ui_test_app_lib",
-      "version": "0.0.1",
-      "kind": "transitive",
-      "source": "git",
-      "url": "https://github.com/tekartik/app_flutter_utils.dart",
-      "gitPath": "example/sdb_ui_test_app_lib",
-      "level": 14,
-      "dependencies": [
-        "flutter",
-        "tekartik_app_dev_menu_flutter",
-        "tekartik_app_flutter_idb",
-        "tekartik_app_platform",
-        "tekartik_app_sdb_ui_flutter"
-      ]
-    },
-    {
-      "name": "tekartik_widget_test_app_lib",
-      "version": "0.0.1",
-      "kind": "transitive",
-      "source": "git",
-      "url": "https://github.com/tekartik/app_flutter_utils.dart",
-      "gitPath": "example/widget_test_app_lib",
+      "url": "https://github.com/tekartik/firebase_tools.dart",
+      "gitPath": "packages/firebase_tools_common",
       "level": 14,
       "dependencies": [
         "cv",
-        "flutter",
-        "tekartik_app_dev_menu_flutter",
-        "tekartik_app_flutter_common_utils",
-        "tekartik_app_flutter_widget",
-        "tekartik_app_platform",
+        "dev_build",
+        "http",
+        "meta",
+        "path",
+        "pool",
+        "process_run",
+        "synchronized",
+        "tekartik_common_build",
+        "tekartik_common_utils",
+        "tekartik_firebase",
+        "tekartik_firebase_auth",
+        "tekartik_firebase_firestore",
+        "tekartik_firebase_storage"
+      ]
+    },
+    {
+      "name": "tekartik_gcr_build",
+      "version": "1.1.0",
+      "kind": "transitive",
+      "source": "git",
+      "url": "https://github.com/tekartik/app_build.dart",
+      "gitPath": "packages/gcr_build",
+      "level": 14,
+      "dependencies": [
+        "dev_build",
+        "path",
+        "process_run",
+        "tekartik_common_build",
         "tekartik_common_utils"
       ]
     },
@@ -9766,6 +9978,7 @@
       "level": 15,
       "dependencies": [
         "flutter",
+        "material_ui",
         "playlr_audio_player",
         "playlr_audio_player_just_audio"
       ]
@@ -9804,142 +10017,102 @@
       ]
     },
     {
-      "name": "tekartik_app_flutter_utils_test_app",
-      "version": "1.0.0+1",
-      "kind": "direct",
-      "source": "git",
-      "url": "https://github.com/tekartik/app_flutter_utils.dart",
-      "gitPath": "example/test_app",
-      "level": 15,
-      "dependencies": [
-        "cupertino_icons",
-        "flutter",
-        "sqflite_common_ffi_web",
-        "tekartik_app_dev_menu_flutter",
-        "tekartik_app_flutter_common_web_utils",
-        "tekartik_app_flutter_sqflite",
-        "tekartik_app_plugin_test_app_lib",
-        "tekartik_app_roboto",
-        "tekartik_app_roboto_test_app_lib",
-        "tekartik_common_test_app_lib",
-        "tekartik_common_web_test_app_lib",
-        "tekartik_fs_test_app_lib",
-        "tekartik_full_screen_test_app_lib",
-        "tekartik_idb_test_app_lib",
-        "tekartik_image_test_app_lib",
-        "tekartik_list_view_test_app_lib",
-        "tekartik_navigator_test_app_lib",
-        "tekartik_prefs_test_app_lib",
-        "tekartik_sdb_ui_test_app_lib",
-        "tekartik_sembast_test_app_lib",
-        "tekartik_sqflite_test_app_lib",
-        "tekartik_test_menu_flutter",
-        "tekartik_widget_test_app_lib"
-      ]
-    },
-    {
-      "name": "tekartik_app_node_build",
-      "version": "0.3.7",
+      "name": "tekartik_app_node_build_menu",
+      "version": "1.0.0",
       "kind": "transitive",
       "source": "git",
       "url": "https://github.com/tekartik/app_node_utils.dart",
-      "gitPath": "app_build",
-      "level": 15,
-      "dependencies": [
-        "build_runner",
-        "build_web_compilers",
-        "dev_build",
-        "path",
-        "process_run",
-        "pub_semver",
-        "tekartik_build_node",
-        "tekartik_common_build",
-        "tekartik_common_utils",
-        "test"
-      ]
-    },
-    {
-      "name": "tekartik_build_flutter",
-      "version": "1.0.5",
-      "kind": "transitive",
-      "source": "git",
-      "url": "https://github.com/tekartik/build_flutter.dart",
-      "gitPath": "packages/build_flutter",
+      "gitPath": "app_build_menu",
       "level": 15,
       "dependencies": [
         "args",
-        "collection",
-        "cv",
         "dev_build",
-        "fs_shim",
         "path",
         "process_run",
-        "tekartik_android_utils",
-        "tekartik_app_io_platform",
-        "tekartik_appstore_publish",
-        "tekartik_built_flutter",
-        "tekartik_common_build",
-        "tekartik_common_utils",
-        "tekartik_lints_flutter",
-        "tekartik_playstore_publish",
-        "xml"
+        "tekartik_app_node_build",
+        "tekartik_build_node"
       ]
     },
     {
-      "name": "tekartik_firebase_tools_common",
-      "version": "0.1.5",
+      "name": "tekartik_build_utils",
+      "version": "0.7.13",
+      "kind": "transitive",
+      "source": "git",
+      "url": "https://github.com/tekartik/build_utils.dart",
+      "level": 15,
+      "dependencies": [
+        "archive",
+        "args",
+        "async",
+        "collection",
+        "dev_build",
+        "fs_shim",
+        "grinder",
+        "path",
+        "process_run",
+        "pub_semver",
+        "tekartik_app_io_zip",
+        "tekartik_app_node_build",
+        "tekartik_common_utils",
+        "tekartik_deploy",
+        "tekartik_io_utils",
+        "tekartik_platform_io",
+        "tekartik_prj_tktools",
+        "tekartik_pub",
+        "tekartik_sc",
+        "tekartik_test_menu_io",
+        "yaml"
+      ]
+    },
+    {
+      "name": "tekartik_firebase_emulator",
+      "version": "1.0.0",
+      "kind": "transitive",
+      "source": "git",
+      "url": "https://github.com/tekartik/firebase_node.dart",
+      "gitPath": "firebase_emulator",
+      "level": 15,
+      "dependencies": [
+        "tekartik_firebase_tools_common"
+      ]
+    },
+    {
+      "name": "tekartik_firebase_tools",
+      "version": "0.1.2",
       "kind": "transitive",
       "source": "git",
       "url": "https://github.com/tekartik/firebase_tools.dart",
-      "gitPath": "packages/firebase_tools_common",
+      "gitPath": "packages/firebase_tools",
       "level": 15,
       "dependencies": [
-        "cv",
         "dev_build",
-        "http",
-        "meta",
-        "path",
-        "process_run",
-        "tekartik_common_build",
-        "tekartik_common_utils",
-        "tekartik_firebase",
-        "tekartik_firebase_auth",
-        "tekartik_firebase_firestore",
-        "tekartik_firebase_storage"
+        "tekartik_firebase_admin_sdk",
+        "tekartik_firebase_tools_common"
       ]
     },
     {
       "name": "tekartik_flutter_build",
-      "version": "0.2.0",
+      "version": "0.2.14",
       "kind": "transitive",
       "source": "git",
       "url": "https://github.com/tekartik/app_build.dart",
       "gitPath": "packages/flutter_build",
       "level": 15,
       "dependencies": [
+        "archive",
+        "args",
+        "crypto",
         "dev_build",
+        "image",
         "path",
         "process_run",
         "tekartik_android_utils",
+        "tekartik_apple_build",
+        "tekartik_build_flutter",
         "tekartik_common_build",
         "tekartik_deploy",
-        "tekartik_web_publish"
-      ]
-    },
-    {
-      "name": "tekartik_gcr_build",
-      "version": "1.0.0",
-      "kind": "transitive",
-      "source": "git",
-      "url": "https://github.com/tekartik/app_build.dart",
-      "gitPath": "packages/gcr_build",
-      "level": 15,
-      "dependencies": [
-        "dev_build",
-        "path",
-        "process_run",
-        "tekartik_common_build",
-        "tekartik_common_utils"
+        "tekartik_web_publish",
+        "yaml"
       ]
     },
     {
@@ -9951,6 +10124,7 @@
       "gitPath": "packages/tkcms_common",
       "level": 15,
       "dependencies": [
+        "crypto",
         "cv",
         "http",
         "idb_shim",
@@ -10024,23 +10198,6 @@
       ]
     },
     {
-      "name": "tekartik_app_node_build_menu",
-      "version": "1.0.0",
-      "kind": "transitive",
-      "source": "git",
-      "url": "https://github.com/tekartik/app_node_utils.dart",
-      "gitPath": "app_build_menu",
-      "level": 16,
-      "dependencies": [
-        "args",
-        "dev_build",
-        "path",
-        "process_run",
-        "tekartik_app_node_build",
-        "tekartik_build_node"
-      ]
-    },
-    {
       "name": "tekartik_build_menu_flutter",
       "version": "0.4.0",
       "kind": "transitive",
@@ -10064,39 +10221,8 @@
       ]
     },
     {
-      "name": "tekartik_build_utils",
-      "version": "0.7.13",
-      "kind": "transitive",
-      "source": "git",
-      "url": "https://github.com/tekartik/build_utils.dart",
-      "level": 16,
-      "dependencies": [
-        "archive",
-        "args",
-        "async",
-        "collection",
-        "dev_build",
-        "fs_shim",
-        "grinder",
-        "path",
-        "process_run",
-        "pub_semver",
-        "tekartik_app_io_zip",
-        "tekartik_app_node_build",
-        "tekartik_common_utils",
-        "tekartik_deploy",
-        "tekartik_io_utils",
-        "tekartik_platform_io",
-        "tekartik_prj_tktools",
-        "tekartik_pub",
-        "tekartik_sc",
-        "tekartik_test_menu_io",
-        "yaml"
-      ]
-    },
-    {
       "name": "tekartik_firebase_build",
-      "version": "0.2.0",
+      "version": "0.2.2",
       "kind": "transitive",
       "source": "git",
       "url": "https://github.com/tekartik/app_build.dart",
@@ -10117,49 +10243,38 @@
       ]
     },
     {
-      "name": "tekartik_firebase_emulator",
+      "name": "tekartik_firebase_functions_admin_sdk_test",
       "version": "1.0.0",
       "kind": "transitive",
       "source": "git",
-      "url": "https://github.com/tekartik/firebase_node.dart",
-      "gitPath": "firebase_emulator",
-      "level": 16,
-      "dependencies": [
-        "tekartik_firebase_tools_common"
-      ]
-    },
-    {
-      "name": "tekartik_firebase_tools",
-      "version": "0.1.2",
-      "kind": "transitive",
-      "source": "git",
-      "url": "https://github.com/tekartik/firebase_tools.dart",
-      "gitPath": "packages/firebase_tools",
-      "level": 16,
-      "dependencies": [
-        "dev_build",
-        "tekartik_firebase_admin_sdk",
-        "tekartik_firebase_tools_common"
-      ]
-    },
-    {
-      "name": "tkcms_ff",
-      "version": "0.1.0+1",
-      "kind": "transitive",
-      "source": "git",
-      "url": "https://github.com/tekartikprj/tkcms.git",
-      "gitPath": "packages/tkcms_ff",
+      "url": "https://github.com/tekartik/firebase_admin_sdk.dart",
+      "gitPath": "firebase_functions_admin_sdk_test",
       "level": 16,
       "dependencies": [
         "cv",
+        "dev_build",
+        "dev_test",
+        "firebase_functions",
         "http",
         "path",
+        "tekartik_app_dev_menu",
         "tekartik_app_http",
+        "tekartik_common_utils",
+        "tekartik_firebase_admin_sdk",
+        "tekartik_firebase_auth",
+        "tekartik_firebase_auth_local",
+        "tekartik_firebase_emulator",
         "tekartik_firebase_firestore",
-        "tekartik_firebase_firestore_node",
-        "tekartik_firebase_functions_node",
-        "tekartik_http_node",
-        "tkcms_common"
+        "tekartik_firebase_firestore_sembast",
+        "tekartik_firebase_functions",
+        "tekartik_firebase_functions_admin_sdk",
+        "tekartik_firebase_functions_admin_sdk_http",
+        "tekartik_firebase_functions_call",
+        "tekartik_firebase_functions_call_http",
+        "tekartik_firebase_functions_test",
+        "tekartik_firebase_local",
+        "tekartik_http",
+        "tekartik_http_io"
       ]
     },
     {
@@ -10172,6 +10287,7 @@
       "level": 16,
       "dependencies": [
         "dev_test",
+        "tekartik_firebase_functions",
         "tkcms_common"
       ]
     },
@@ -10185,9 +10301,11 @@
       "level": 16,
       "dependencies": [
         "cupertino_icons",
+        "cupertino_ui",
         "cv",
         "flutter",
         "flutter_lints",
+        "material_ui",
         "rxdart",
         "tekartik_app_date",
         "tekartik_app_flutter_common_utils",
@@ -10221,9 +10339,11 @@
         "markdown",
         "meta",
         "path",
+        "process_run",
         "rxdart",
         "sembast",
         "tekaly_sdb_synced",
+        "tekaly_sdb_synced_media",
         "tekaly_sembast_synced",
         "tekaly_synced_db_common",
         "tekartik_app_bloc",
@@ -10266,8 +10386,10 @@
         "tekartik_gdrive_api_utils",
         "tekartik_html",
         "tekartik_http",
+        "tekartik_mail",
         "tekartik_mustache",
         "tekartik_mustache_fs",
+        "tekartik_prefs",
         "tekartik_test_menu_browser",
         "tekartik_yacht",
         "tkcms_common",
@@ -10321,41 +10443,6 @@
       ]
     },
     {
-      "name": "tekartik_firebase_functions_admin_sdk_test",
-      "version": "1.0.0",
-      "kind": "transitive",
-      "source": "git",
-      "url": "https://github.com/tekartik/firebase_admin_sdk.dart",
-      "gitPath": "firebase_functions_admin_sdk_test",
-      "level": 17,
-      "dependencies": [
-        "cv",
-        "dev_build",
-        "dev_test",
-        "firebase_functions",
-        "http",
-        "path",
-        "tekartik_app_dev_menu",
-        "tekartik_app_http",
-        "tekartik_common_utils",
-        "tekartik_firebase_admin_sdk",
-        "tekartik_firebase_auth",
-        "tekartik_firebase_auth_local",
-        "tekartik_firebase_emulator",
-        "tekartik_firebase_firestore",
-        "tekartik_firebase_firestore_sembast",
-        "tekartik_firebase_functions",
-        "tekartik_firebase_functions_admin_sdk",
-        "tekartik_firebase_functions_admin_sdk_http",
-        "tekartik_firebase_functions_call",
-        "tekartik_firebase_functions_call_http",
-        "tekartik_firebase_functions_test",
-        "tekartik_firebase_local",
-        "tekartik_http",
-        "tekartik_http_io"
-      ]
-    },
-    {
       "name": "tkcms_admin_app",
       "version": "1.0.0+1",
       "kind": "direct",
@@ -10365,8 +10452,11 @@
       "level": 17,
       "dependencies": [
         "cupertino_icons",
+        "cupertino_ui",
         "flutter",
         "flutter_localizations",
+        "intl",
+        "material_ui",
         "package_info_plus",
         "rxdart",
         "tekaly_firestore_explorer",
@@ -10388,6 +10478,28 @@
       ]
     },
     {
+      "name": "tkcms_ff",
+      "version": "0.1.0+1",
+      "kind": "transitive",
+      "source": "git",
+      "url": "https://github.com/tekartikprj/tkcms.git",
+      "gitPath": "packages/tkcms_ff",
+      "level": 17,
+      "dependencies": [
+        "cv",
+        "http",
+        "path",
+        "tekartik_app_http",
+        "tekartik_firebase_firestore",
+        "tekartik_firebase_firestore_node",
+        "tekartik_firebase_functions_node",
+        "tekartik_http_node",
+        "tekartik_platform_node",
+        "tkcms_common",
+        "tkcms_test"
+      ]
+    },
+    {
       "name": "festenao_base_app",
       "version": "1.0.0+1",
       "kind": "direct",
@@ -10401,14 +10513,17 @@
         "festenao_theme",
         "flutter",
         "flutter_blurhash",
+        "material_ui",
         "path",
         "tekaly_sembast_synced",
         "tekartik_app_flutter_common_utils",
         "tekartik_app_flutter_common_web_utils",
+        "tekartik_app_flutter_sembast",
         "tekartik_app_flutter_widget",
         "tekartik_app_navigator_flutter",
         "tekartik_app_url_launcher_flutter",
         "tekartik_common_utils",
+        "tekartik_firebase_firestore",
         "tekartik_firebase_storage_rest",
         "tekartik_web_splash",
         "tkcms_user_app"
@@ -10431,6 +10546,7 @@
         "flutter",
         "fs_shim",
         "idb_shim",
+        "material_ui",
         "path_provider",
         "sembast",
         "tekaly_assets",
@@ -10444,9 +10560,11 @@
         "tekartik_app_flutter_fs",
         "tekartik_app_flutter_widget",
         "tekartik_app_navigator_flutter",
+        "tekartik_app_pb",
         "tekartik_app_prefs",
         "tekartik_app_rx_bloc_flutter",
         "tekartik_app_rx_utils",
+        "tekartik_app_text",
         "tekartik_common_utils",
         "tekartik_firebase_firestore",
         "tekartik_test_menu_flutter",
@@ -10464,6 +10582,7 @@
       "dependencies": [
         "festenao_common",
         "flutter",
+        "material_ui",
         "tekartik_app_cv_sdb",
         "url_launcher"
       ]
@@ -10545,13 +10664,15 @@
         "festenao_base_app",
         "festenao_blur_hash",
         "festenao_common",
+        "festenao_markdown",
+        "festenao_theme",
         "flutter",
         "flutter_blurhash",
         "flutter_localizations",
-        "flutter_markdown",
         "fs_shim",
         "image",
         "intl",
+        "material_ui",
         "path",
         "rxdart",
         "sembast",
@@ -10575,8 +10696,13 @@
         "tekartik_app_rx_utils",
         "tekartik_app_sembast_firestore_type_adapters",
         "tekartik_common_utils",
+        "tekartik_firebase_auth_flutter",
         "tekartik_firebase_auth_local",
         "tekartik_firebase_auth_sembast",
+        "tekartik_firebase_firestore_flutter",
+        "tekartik_firebase_flutter",
+        "tekartik_firebase_flutter_ui_auth",
+        "tekartik_firebase_storage_flutter",
         "tekartik_firebase_ui_auth",
         "tekartik_firebase_ui_firestore",
         "tkcms_admin_app",
@@ -10596,6 +10722,7 @@
         "festenao_common_flutter",
         "festenao_lyrics",
         "flutter",
+        "material_ui",
         "scrollable_positioned_list",
         "tekaly_lyrics",
         "tekaly_lyrics_view",
@@ -10634,15 +10761,16 @@
       "gitPath": "packages/festenao_support",
       "level": 19,
       "dependencies": [
+        "args",
         "dev_build",
         "festenao_common",
         "fs_shim",
         "path",
+        "process_run",
         "sembast",
         "tekaly_sembast_synced",
         "tekartik_android_utils",
         "tekartik_app_dev_menu",
-        "tekartik_app_sembast",
         "tekartik_build_menu_flutter",
         "tekartik_firebase_admin_sdk",
         "tekartik_firebase_auth",
@@ -10667,12 +10795,15 @@
       "level": 19,
       "dependencies": [
         "festenao_common_flutter",
+        "festenao_theme",
         "flutter",
         "http",
+        "material_ui",
         "media_kit",
         "media_kit_libs_video",
         "media_kit_video",
         "pointer_interceptor",
+        "web",
         "youtube_explode_dart",
         "youtube_player_iframe"
       ]
@@ -10688,7 +10819,6 @@
         "festenao_blur_hash",
         "festenao_common",
         "festenao_support",
-        "idb_shim_html_compat",
         "idb_sqflite_common_test",
         "idb_test",
         "linkelio_common",
@@ -10836,6 +10966,7 @@
         "festenao_theme",
         "festenao_youtube_player",
         "flutter",
+        "material_ui",
         "tekartik_web_splash"
       ]
     },

@@ -377,12 +377,6 @@ dependencies:
       url: https://github.com/tekartik/idb_shim_more.dart
       path: packages/idb_provider
 
-  idb_shim_html_compat:
-    git:
-      url: https://github.com/tekartik/idb_shim_more.dart
-      path: packages/idb_shim_html_compat
-
-    version: '>=0.3.3'
   sembast_web_html_compat:
     git:
       url: https://github.com/tekartik/idb_shim_more.dart
