@@ -778,14 +778,6 @@ dependencies:
     git:
       url: https://github.com/tekartik/app_build.dart
       path: packages/firebase_build
-  tekartik_flutter_driver_build:
-    git:
-      url: https://github.com/tekartik/app_build.dart
-      path: packages/flutter_driver_build
-  tekartik_flutter_todo_scenario:
-    git:
-      url: https://github.com/tekartik/app_build.dart
-      path: packages/flutter_todo_scenario
   tekartik_jaspr_build:
     git:
       url: https://github.com/tekartik/app_build.dart

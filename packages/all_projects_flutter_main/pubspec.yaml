@@ -330,10 +330,18 @@ dependencies:
   # alextekartik (2026-12-21), by repository; support, example, exp and app
   # packages left out.
   # tekartik/app_build.dart
+  tekartik_flutter_driver_build:
+    git:
+      url: https://github.com/tekartik/app_build.dart
+      path: packages/flutter_driver_build
   tekartik_flutter_todo_scenario_app:
     git:
       url: https://github.com/tekartik/app_build.dart
       path: packages/flutter_todo_scenario_app
+  tekartik_flutter_todo_scenario:
+    git:
+      url: https://github.com/tekartik/app_build.dart
+      path: packages/flutter_todo_scenario
   # tekartik/app_camera.dart
   tekartik_qrscan_flutter:
     git:
