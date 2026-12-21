@@ -5,7 +5,11 @@ tekartik Flutter packages (git dependencies) and on the latest published
 tekartik packages (hosted, with a floor), so that `flutter pub get` proves
 they still resolve together on the current Flutter SDK. It depends on its
 pure Dart twin [all_projects_main](../all_projects_main): a pure Dart package
-goes in that list, a package needing Flutter in this one.
+goes in that list, a package needing Flutter in this one. Between them, they
+hold every public library package of the tekartik, tekartikprj and
+alextekartik GitHub repositories; support, example, exp, test app and app
+packages are left out. A package taken out of the list goes in a `_tmp`
+section, with the reason.
 
 Run by `repo_support/tool/run_ci_flutter.dart` (`pubGetOnly`, Flutter stable
 and beta) and by the downgrade analyze workflow. A failing `pub get` here

@@ -706,7 +706,765 @@ dependencies:
     git:
       url: https://github.com/tekartik/google_auth.dart
       path: google_auth_test
+  # Every public library package of tekartik, tekartikprj and alextekartik
+  # (2026-12-21), by repository; support, example, exp and app packages left out.
+  # alextekartik/audio_test_asset.dart
+  tekartik_audio_test_asset:
+    git:
+      url: https://github.com/alextekartik/audio_test_asset.dart
+  # alextekartik/google-jsapi.dart
+  tekartik_google_jsapi:
+    git:
+      url: https://github.com/alextekartik/google-jsapi.dart
+  # alextekartik/google-jsapi-picker.dart
+  tekartik_google_jsapi_picker:
+    git:
+      url: https://github.com/alextekartik/google-jsapi-picker.dart
+  # alextekartik/tekartik_pdf_js.dart
+  tekartik_pdf_js:
+    git:
+      url: https://github.com/alextekartik/tekartik_pdf_js.dart
+  # tekartik/aliyun.dart
+  tekartik_aliyun_fc_http:
+    git:
+      url: https://github.com/tekartik/aliyun.dart
+      path: common/fc_http
+  tekartik_aliyun_fc:
+    git:
+      url: https://github.com/tekartik/aliyun.dart
+      path: common/fc
+  tekartik_aliyun_oss_fs:
+    git:
+      url: https://github.com/tekartik/aliyun.dart
+      path: common/oss_fs
+  tekartik_aliyun_oss:
+    git:
+      url: https://github.com/tekartik/aliyun.dart
+      path: common/oss
+  tekartik_aliyun_tablestore_sembast:
+    git:
+      url: https://github.com/tekartik/aliyun.dart
+      path: common/tablestore_sembast
+  tekartik_aliyun_tablestore:
+    git:
+      url: https://github.com/tekartik/aliyun.dart
+      path: common/tablestore
+  tekartik_aliyun_fc_node:
+    git:
+      url: https://github.com/tekartik/aliyun.dart
+      path: node/fc_node
+  tekartik_aliyun_oss_node:
+    git:
+      url: https://github.com/tekartik/aliyun.dart
+      path: node/oss_node
+  tekartik_aliyun_tablestore_test:
+    git:
+      url: https://github.com/tekartik/aliyun.dart
+      path: test/tablestore_test
+  # tekartik/android_utils.dart
+  tekartik_android_utils:
+    git:
+      url: https://github.com/tekartik/android_utils.dart
+  # tekartik/app_build.dart
+  tekartik_apple_build:
+    git:
+      url: https://github.com/tekartik/app_build.dart
+      path: packages/apple_build
+  tekartik_common_build:
+    git:
+      url: https://github.com/tekartik/app_build.dart
+      path: packages/common_build
+  tekartik_firebase_build:
+    git:
+      url: https://github.com/tekartik/app_build.dart
+      path: packages/firebase_build
+  tekartik_flutter_driver_build:
+    git:
+      url: https://github.com/tekartik/app_build.dart
+      path: packages/flutter_driver_build
+  tekartik_flutter_todo_scenario:
+    git:
+      url: https://github.com/tekartik/app_build.dart
+      path: packages/flutter_todo_scenario
+  tekartik_jaspr_build:
+    git:
+      url: https://github.com/tekartik/app_build.dart
+      path: packages/jaspr_build
+  tekartik_web_publish:
+    git:
+      url: https://github.com/tekartik/app_build.dart
+      path: packages/web_publish
+  tekartik_web_worker_build:
+    git:
+      url: https://github.com/tekartik/app_build.dart
+      path: packages/web_worker_build
+  # tekartik/app_camera.dart
+  tekartik_camera_web:
+    git:
+      url: https://github.com/tekartik/app_camera.dart
+      path: camera_web
+  tekartik_js_qr:
+    git:
+      url: https://github.com/tekartik/app_camera.dart
+      path: js_qr
+  # tekartik/app_common_utils.dart
+  tekartik_app_agent_mcp:
+    git:
+      url: https://github.com/tekartik/app_common_utils.dart
+      path: app_agent_mcp
+  tekartik_app_agent:
+    git:
+      url: https://github.com/tekartik/app_common_utils.dart
+      path: app_agent
+  tekartik_app_bloc:
+    git:
+      url: https://github.com/tekartik/app_common_utils.dart
+      path: app_bloc
+  tekartik_app_crypto:
+    git:
+      url: https://github.com/tekartik/app_common_utils.dart
+      path: app_crypto
+  tekartik_app_csv:
+    git:
+      url: https://github.com/tekartik/app_common_utils.dart
+      path: app_csv
+  tekartik_app_cv_firestore:
+    git:
+      url: https://github.com/tekartik/app_common_utils.dart
+      path: app_cv_firestore
+  tekartik_app_cv_sembast:
+    git:
+      url: https://github.com/tekartik/app_common_utils.dart
+      path: app_cv_sembast
+  tekartik_app_date:
+    git:
+      url: https://github.com/tekartik/app_common_utils.dart
+      path: app_date
+  tekartik_app_dock:
+    git:
+      url: https://github.com/tekartik/app_common_utils.dart
+      path: app_dock
+  tekartik_app_emit:
+    git:
+      url: https://github.com/tekartik/app_common_utils.dart
+      path: app_emit
+  tekartik_app_firebase_local:
+    git:
+      url: https://github.com/tekartik/app_common_utils.dart
+      path: app_firebase_local
+  tekartik_app_http:
+    git:
+      url: https://github.com/tekartik/app_common_utils.dart
+      path: app_http
+  tekartik_app_intl:
+    git:
+      url: https://github.com/tekartik/app_common_utils.dart
+      path: app_intl
+  tekartik_app_lints:
+    git:
+      url: https://github.com/tekartik/app_common_utils.dart
+      path: app_lints
+  tekartik_app_mirrors:
+    git:
+      url: https://github.com/tekartik/app_common_utils.dart
+      path: app_mirrors
+  tekartik_app_pager:
+    git:
+      url: https://github.com/tekartik/app_common_utils.dart
+      path: app_pager
+  tekartik_app_pb:
+    git:
+      url: https://github.com/tekartik/app_common_utils.dart
+      path: app_pb
+  tekartik_app_rx_bloc:
+    git:
+      url: https://github.com/tekartik/app_common_utils.dart
+      path: app_rx_bloc
+  tekartik_app_rx:
+    git:
+      url: https://github.com/tekartik/app_common_utils.dart
+      path: app_rx
+  tekartik_app_sembast_secure:
+    git:
+      url: https://github.com/tekartik/app_common_utils.dart
+      path: app_sembast_secure
+  tekartik_app_sembast:
+    git:
+      url: https://github.com/tekartik/app_common_utils.dart
+      path: app_sembast
+  tekartik_app_serialize:
+    git:
+      url: https://github.com/tekartik/app_common_utils.dart
+      path: app_serialize
+  tekartik_app_sqflite:
+    git:
+      url: https://github.com/tekartik/app_common_utils.dart
+      path: app_sqflite
+  tekartik_app_common_utils:
+    git:
+      url: https://github.com/tekartik/app_common_utils.dart
+      path: app
+  tekartik_app_web_scrapper:
+    git:
+      url: https://github.com/tekartik/app_common_utils.dart
+      path: app_web_scrapper
+  # tekartik/app_flutter_utils.dart
+  tekartik_app_lints_flutter:
+    git:
+      url: https://github.com/tekartik/app_flutter_utils.dart
+      path: app_lints
+  tekartik_app_roboto:
+    git:
+      url: https://github.com/tekartik/app_flutter_utils.dart
+      path: app_roboto
+  # tekartik/app_image.dart
+  tekartik_app_image:
+    git:
+      url: https://github.com/tekartik/app_image.dart
+      path: packages/app_image
+  tekartik_app_image_webp:
+    git:
+      url: https://github.com/tekartik/app_image.dart
+      path: packages/app_image_webp
+  tekartik_app_image_webp_web_worker:
+    git:
+      url: https://github.com/tekartik/app_image.dart
+      path: packages/app_image_webp_web_worker
+  # tekartik/app_io_utils.dart
+  tekartik_app_args:
+    git:
+      url: https://github.com/tekartik/app_io_utils.dart
+      path: packages/app_args
+  # tekartik/app_node_utils.dart
+  tekartik_app_node_build_menu:
+    git:
+      url: https://github.com/tekartik/app_node_utils.dart
+      path: app_build_menu
+  tekartik_app_node_build:
+    git:
+      url: https://github.com/tekartik/app_node_utils.dart
+      path: app_build
+  tekartik_app_node_utils:
+    git:
+      url: https://github.com/tekartik/app_node_utils.dart
+      path: node_utils
+  # tekartik/app_web_utils.dart
+  tekartik_app_web_build:
+    git:
+      url: https://github.com/tekartik/app_web_utils.dart
+      path: packages/app_build
+  tekartik_sw_build:
+    git:
+      url: https://github.com/tekartik/app_web_utils.dart
+      path: packages/sw_build
+  tekartik_sw_utils:
+    git:
+      url: https://github.com/tekartik/app_web_utils.dart
+      path: packages/sw_utils
+  # tekartik/bluetooth.dart
+  tekartik_bluetooth_server:
+    git:
+      url: https://github.com/tekartik/bluetooth.dart
+      path: bluetooth_server
+  tekartik_bluetooth_web:
+    git:
+      url: https://github.com/tekartik/bluetooth.dart
+      path: bluetooth_web
+  # tekartik/bootstrap_asset.dart
+  tekartik_bootstrap_asset:
+    git:
+      url: https://github.com/tekartik/bootstrap_asset.dart
+  # tekartik/bootstrap.dart
+  tekartik_bootstrap:
+    git:
+      url: https://github.com/tekartik/bootstrap.dart
+  # tekartik/browser_utils.dart
+  tekartik_browser_utils:
+    git:
+      url: https://github.com/tekartik/browser_utils.dart
+  # tekartik/build_flutter.dart
+  tekartik_build_flutter:
+    git:
+      url: https://github.com/tekartik/build_flutter.dart
+      path: packages/build_flutter
+  tekartik_built_flutter:
+    git:
+      url: https://github.com/tekartik/build_flutter.dart
+      path: packages/built_flutter
+  # tekartik/build_node.dart
+  tekartik_build_node:
+    git:
+      url: https://github.com/tekartik/build_node.dart
+      path: packages/build_node
+  # tekartik/common.dart
+  tekartik_lints:
+    git:
+      url: https://github.com/tekartik/common.dart
+      path: packages/lints
+  # tekartik/common_flutter.dart
+  tekartik_lints_flutter:
+    git:
+      url: https://github.com/tekartik/common_flutter.dart
+      path: packages/lints_flutter
+  # tekartik/common_node.dart
+  tekartik_stdio_node:
+    git:
+      url: https://github.com/tekartik/common_node.dart
+      path: stdio_node
+  # tekartik/deploy.dart
+  tekartik_deploy:
+    git:
+      url: https://github.com/tekartik/deploy.dart
+  # tekartik/firebase_admin_sdk.dart
+  tekartik_firebase_admin_sdk:
+    git:
+      url: https://github.com/tekartik/firebase_admin_sdk.dart
+      path: firebase_admin_sdk
+  tekartik_firebase_functions_admin_sdk_http:
+    git:
+      url: https://github.com/tekartik/firebase_admin_sdk.dart
+      path: firebase_functions_admin_sdk_http
+  # tekartik/firebase_auth.dart
+  tekartik_firebase_auth_jwt:
+    git:
+      url: https://github.com/tekartik/firebase_auth.dart
+      path: auth_jwt
+  tekartik_firebase_auth_local:
+    git:
+      url: https://github.com/tekartik/firebase_auth.dart
+      path: auth_local
+  tekartik_firebase_auth:
+    git:
+      url: https://github.com/tekartik/firebase_auth.dart
+      path: auth
+  tekartik_firebase_auth_test:
+    git:
+      url: https://github.com/tekartik/firebase_auth.dart
+      path: auth_test
+  # tekartik/firebase.dart
+  tekartik_firebase_local:
+    git:
+      url: https://github.com/tekartik/firebase.dart
+      path: firebase_local
+  tekartik_firebase_persistence:
+    git:
+      url: https://github.com/tekartik/firebase.dart
+      path: firebase_persistence
+  tekartik_firebase_sim:
+    git:
+      url: https://github.com/tekartik/firebase.dart
+      path: firebase_sim
+  tekartik_firebase:
+    git:
+      url: https://github.com/tekartik/firebase.dart
+      path: firebase
+  tekartik_firebase_test:
+    git:
+      url: https://github.com/tekartik/firebase.dart
+      path: firebase_test
+  # tekartik/firebase_firestore.dart
+  tekartik_firebase_firestore:
+    git:
+      url: https://github.com/tekartik/firebase_firestore.dart
+      path: firestore
+  tekartik_firebase_firestore_test:
+    git:
+      url: https://github.com/tekartik/firebase_firestore.dart
+      path: firestore_test
+  # tekartik/firebase_functions.dart
+  tekartik_firebase_functions_http:
+    git:
+      url: https://github.com/tekartik/firebase_functions.dart
+      path: firebase_functions_http
+  tekartik_firebase_functions_sim:
+    git:
+      url: https://github.com/tekartik/firebase_functions.dart
+      path: firebase_functions_sim
+  tekartik_firebase_functions:
+    git:
+      url: https://github.com/tekartik/firebase_functions.dart
+      path: firebase_functions
+  tekartik_firebase_functions_test:
+    git:
+      url: https://github.com/tekartik/firebase_functions.dart
+      path: firebase_functions_test
+  # tekartik/firebase_node.dart
+  tekartik_firebase_node_test:
+    git:
+      url: https://github.com/tekartik/firebase_node.dart
+      path: firebase_node_test
+  tekartik_pubsub_node:
+    git:
+      url: https://github.com/tekartik/firebase_node.dart
+      path: pubsub_node
+  # tekartik/firebase_rest.dart
+  tekartik_firebase_ai_logic_rest:
+    git:
+      url: https://github.com/tekartik/firebase_rest.dart
+      path: ai_logic_rest
+  # tekartik/firebase_storage.dart
+  tekartik_firebase_storage_fs:
+    git:
+      url: https://github.com/tekartik/firebase_storage.dart
+      path: storage_fs
+  tekartik_firebase_storage:
+    git:
+      url: https://github.com/tekartik/firebase_storage.dart
+      path: storage
+  tekartik_firebase_storage_test:
+    git:
+      url: https://github.com/tekartik/firebase_storage.dart
+      path: storage_test
+  # tekartik/firebase_vertex_ai.dart
+  tekartik_google_ai:
+    git:
+      url: https://github.com/tekartik/firebase_vertex_ai.dart
+      path: google_ai
+  tekartik_firebase_vertex_ai_google:
+    git:
+      url: https://github.com/tekartik/firebase_vertex_ai.dart
+      path: vertex_ai_google
+  # tekartik/fs_shim.dart
+  tekartik_fs_browser:
+    git:
+      url: https://github.com/tekartik/fs_shim.dart
+      path: fs_browser
+  tekartik_fs_io:
+    git:
+      url: https://github.com/tekartik/fs_shim.dart
+      path: fs_io
+  # tekartik/ftp.dart
+  tekartik_ftp_client_io:
+    git:
+      url: https://github.com/tekartik/ftp.dart
+      path: ftp_client_io
+  tekartik_ftp_server_io:
+    git:
+      url: https://github.com/tekartik/ftp.dart
+      path: ftp_server_io
+  tekartik_ftp:
+    git:
+      url: https://github.com/tekartik/ftp.dart
+      path: ftp
+  # tekartik/gapi.dart
+  tekartik_gsheet_api_utils:
+    git:
+      url: https://github.com/tekartik/gapi.dart
+      path: gsheet_api_utils
+  # tekartik/http.dart
+  tekartik_http_browser:
+    git:
+      url: https://github.com/tekartik/http.dart
+      path: http_browser
+  tekartik_http:
+    git:
+      url: https://github.com/tekartik/http.dart
+      path: http
+  tekartik_http_test:
+    git:
+      url: https://github.com/tekartik/http.dart
+      path: http_test
+  # tekartik/http_redirect.dart
+  tekartik_http_firestore_redirect:
+    git:
+      url: https://github.com/tekartik/http_redirect.dart
+      path: packages/http_firestore_redirect
+  tekartik_http_redirect_test:
+    git:
+      url: https://github.com/tekartik/http_redirect.dart
+      path: packages/http_redirect_test
+  # tekartik/idb_shim_more.dart
+  tekartik_sdb_sembast:
+    git:
+      url: https://github.com/tekartik/idb_shim_more.dart
+      path: packages/sdb_sembast
+  # tekartik/io_auth_utils.dart
+  tekartik_io_auth_utils:
+    git:
+      url: https://github.com/tekartik/io_auth_utils.dart
+  # tekartik/io_utils.dart
+  tekartik_io_utils:
+    git:
+      url: https://github.com/tekartik/io_utils.dart
+  # tekartik/jquery_asset.dart
+  tekartik_jquery_asset:
+    git:
+      url: https://github.com/tekartik/jquery_asset.dart
+  # tekartik/jquery.dart
+  tekartik_jquery:
+    git:
+      url: https://github.com/tekartik/jquery.dart
+  # tekartik/js_utils.dart
+  tekartik_js_utils_interop:
+    git:
+      url: https://github.com/tekartik/js_utils.dart
+      path: js_utils_interop
+  tekartik_js_utils:
+    git:
+      url: https://github.com/tekartik/js_utils.dart
+      path: js_utils
+  # tekartik/mail.dart
+  tekartik_mail_mailjet:
+    git:
+      url: https://github.com/tekartik/mail.dart
+      path: packages/mail_mailjet
+  tekartik_mail:
+    git:
+      url: https://github.com/tekartik/mail.dart
+      path: packages/mail
+  # tekartik/material_asset.dart
+  tekartik_material_asset:
+    git:
+      url: https://github.com/tekartik/material_asset.dart
+  # tekartik/mdl_js.dart
+  tekartik_mdl_js:
+    git:
+      url: https://github.com/tekartik/mdl_js.dart
+  # tekartik/mustache.dart
+  tekartik_mustache_fs:
+    git:
+      url: https://github.com/tekartik/mustache.dart
+      path: mustache_fs
+  tekartik_mustache:
+    git:
+      url: https://github.com/tekartik/mustache.dart
+      path: mustache
+  # tekartik/platform.dart
+  tekartik_platform_browser:
+    git:
+      url: https://github.com/tekartik/platform.dart
+      path: platform_browser
+  tekartik_platform_io:
+    git:
+      url: https://github.com/tekartik/platform.dart
+      path: platform_io
+  tekartik_platform:
+    git:
+      url: https://github.com/tekartik/platform.dart
+      path: platform
+  tekartik_platform_test:
+    git:
+      url: https://github.com/tekartik/platform.dart
+      path: platform_test
+  # tekartik/prefs.dart
+  tekartik_prefs_browser:
+    git:
+      url: https://github.com/tekartik/prefs.dart
+      path: prefs_browser
+  tekartik_prefs:
+    git:
+      url: https://github.com/tekartik/prefs.dart
+      path: prefs
+  # tekartikprj/audio
+  tekartik_audio_input:
+    git:
+      url: https://github.com/tekartikprj/audio
+      path: packages/audio_input
+  tekartik_audio_play:
+    git:
+      url: https://github.com/tekartikprj/audio
+      path: packages/audio_play
+  tekartik_audio_tag:
+    git:
+      url: https://github.com/tekartikprj/audio
+      path: packages/audio_tag
+  tekartik_audio_eq:
+    git:
+      url: https://github.com/tekartikprj/audio
+      path: packages/eq
+  tekartik_pitch:
+    git:
+      url: https://github.com/tekartikprj/audio
+      path: packages/pitch
+  tekartik_pitch_web_worker:
+    git:
+      url: https://github.com/tekartikprj/audio
+      path: packages/pitch_web_worker
+  tekartik_audio_waveform:
+    git:
+      url: https://github.com/tekartikprj/audio
+      path: packages/waveform
+  # tekartikprj/bg_removal.dart
+  tekartik_bg_removal_web:
+    git:
+      url: https://github.com/tekartikprj/bg_removal.dart
+      path: packages/bg_removal_web
+  # tekartikprj/midi_device
+  tekartik_alsa_midi_linux:
+    git:
+      url: https://github.com/tekartikprj/midi_device
+      path: packages/alsa_midi_linux
+  tekartik_midi_device:
+    git:
+      url: https://github.com/tekartikprj/midi_device
+      path: packages/midi_device
+  # tekartikprj/milomedy
+  tekartik_libao:
+    git:
+      url: https://github.com/tekartikprj/milomedy
+      path: packages/libao
+  milomedy_midi_asset:
+    git:
+      url: https://github.com/tekartikprj/milomedy
+      path: packages/midi_asset
+  milomedy_midi_engine:
+    git:
+      url: https://github.com/tekartikprj/milomedy
+      path: packages/midi_engine
+  milomedy_midi_synth:
+    git:
+      url: https://github.com/tekartikprj/milomedy
+      path: packages/midi_synth
+  milomedy_midi_synth_sf2:
+    git:
+      url: https://github.com/tekartikprj/milomedy
+      path: packages/midi_synth_sf2
+  tekartik_port_audio:
+    git:
+      url: https://github.com/tekartikprj/milomedy
+      path: packages/port_audio
+  tekartik_raw_audio:
+    git:
+      url: https://github.com/tekartikprj/milomedy
+      path: packages/raw_audio
+  tekartik_raw_audio_wav:
+    git:
+      url: https://github.com/tekartikprj/milomedy
+      path: packages/raw_audio_wav
+  milomedy_sound_fonts:
+    git:
+      url: https://github.com/tekartikprj/milomedy
+      path: packages/sound_fonts
+  milomedy_vorbis:
+    git:
+      url: https://github.com/tekartikprj/milomedy
+      path: packages/vorbis
+  # tekartikprj/music
+  tekaly_lyrics_core:
+    git:
+      url: https://github.com/tekartikprj/music
+      path: packages/lyrics_core
+  # tekartikprj/tekaly
+  tekaly_file_picker:
+    git:
+      url: https://github.com/tekartikprj/tekaly
+      path: packages/file_picker
+  tekaly_firestore_synced:
+    git:
+      url: https://github.com/tekartikprj/tekaly
+      path: packages/firestore_synced
+  tekaly_sdb_synced_media:
+    git:
+      url: https://github.com/tekartikprj/tekaly
+      path: packages/sdb_synced_media
+  tekaly_synced_db_common:
+    git:
+      url: https://github.com/tekartikprj/tekaly
+      path: packages/synced_db_common
+  tekaly_synced_db_common_test:
+    git:
+      url: https://github.com/tekartikprj/tekaly
+      path: packages/synced_db_common_test
+  tekaly_stat:
+    git:
+      url: https://github.com/tekartikprj/tekaly
+      path: packages/tekaly_stat
+  # tekartik/process_run.dart
+  process_run_test:
+    git:
+      url: https://github.com/tekartik/process_run.dart
+      path: packages/process_run_test
+  # tekartik/pub.dart
+  tekartik_pub:
+    git:
+      url: https://github.com/tekartik/pub.dart
+  # tekartik/sembast.dart
+  sembast_test:
+    git:
+      url: https://github.com/tekartik/sembast.dart
+      path: sembast_test
+  # tekartik/sqflite_more
+  sqflite_common_server:
+    git:
+      url: https://github.com/tekartik/sqflite_more
+      path: sqflite_common_server
+  # tekartik/test_menu.dart
+  tekartik_test_menu_browser:
+    git:
+      url: https://github.com/tekartik/test_menu.dart
+      path: test_menu_browser
+  tekartik_test_menu_io:
+    git:
+      url: https://github.com/tekartik/test_menu.dart
+      path: test_menu_io
+  tekartik_test_menu_node:
+    git:
+      url: https://github.com/tekartik/test_menu.dart
+      path: test_menu_node
+  tekartik_test_menu:
+    git:
+      url: https://github.com/tekartik/test_menu.dart
+      path: test_menu
+  # tekartik/web_socket.dart
+  tekartik_web_socket_browser:
+    git:
+      url: https://github.com/tekartik/web_socket.dart
+      path: web_socket_browser
+  tekartik_web_socket_io:
+    git:
+      url: https://github.com/tekartik/web_socket.dart
+      path: web_socket_io
+  tekartik_web_socket:
+    git:
+      url: https://github.com/tekartik/web_socket.dart
+      path: web_socket
 _tmp:
+  # Dart 1 only (sdk '>=1.0.0 <2.0.0'), pub get fails (2026-12-21).
+  tekartik_chrome_ogg_encoder:
+    git:
+      url: https://github.com/alextekartik/chrome_ogg_encoder.dart
+  # No sdk constraint, refused by Dart 3 (2026-12-21).
+  tekartik_midi_js:
+    git:
+      url: https://github.com/alextekartik/midi_js.dart
+  # Dart 1 only (sdk '>=1.0.0 <2.0.0'), pub get fails (2026-12-21).
+  tekartik_bootstrap_material_design_asset:
+    git:
+      url: https://github.com/alextekartik/tekartik_bootstrap_material_design_asset.dart
+  # No sdk constraint, refused by Dart 3 (2026-12-21).
+  tekartik_jqm_asset:
+    git:
+      url: https://github.com/alextekartik/tekartik_jqm_asset.dart
+  # No sdk constraint, refused by Dart 3 (2026-12-21).
+  tekartik_web_asset_roboto_condensed_latin:
+    git:
+      url: https://github.com/alextekartik/tekartik_web_asset.dart
+      path: font/roboto_condensed_latin
+  # No sdk constraint, refused by Dart 3 (2026-12-21).
+  tekartik_web_asset_roboto_latin:
+    git:
+      url: https://github.com/alextekartik/tekartik_web_asset.dart
+      path: font/roboto_latin
+  # Its siblings (tekartik_google_auth_io and _test here; _flutter in
+  # all_projects_flutter_main) depend on it by path (../google_auth), which pub
+  # turns into a git dependency at the resolved commit, not at HEAD: listed from
+  # git HEAD, pub get fails (2026-12-21). Resolved through them.
+  tekartik_google_auth:
+    git:
+      url: https://github.com/tekartik/google_auth.dart
+      path: google_auth
+  # Dart 2 only (sdk '>=2.0.0 <3.0.0'), pub get fails (2026-12-21).
+  tekartik_mdc_asset:
+    git:
+      url: https://github.com/tekartik/mdc_asset.dart
+  # Its siblings (tekartik_bg_removal_web here; _flutter, _mlkit and _onnx in
+  # all_projects_flutter_main) depend on it by path (../bg_removal), which pub
+  # turns into a git dependency at the resolved commit, not at HEAD: listed from
+  # git HEAD, pub get fails (2026-12-21). Resolved through them.
+  tekartik_bg_removal:
+    git:
+      url: https://github.com/tekartikprj/bg_removal.dart
+      path: packages/bg_removal
   # Not supported anymore
   tekartik_firebase_auth_browser:
     git:

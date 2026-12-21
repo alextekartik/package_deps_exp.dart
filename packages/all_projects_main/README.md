@@ -10,5 +10,10 @@ Run by `repo_support/tool/run_ci.dart` (`pubGetOnly`). A failing `pub get`
 here means a package, or one of its constraints, no longer resolves with the
 others: fix the package, or drop it from the list.
 
+The list holds every public library package of the tekartik, tekartikprj
+and alextekartik GitHub repositories (a package other packages may depend
+on), plus a few of other owners (tekaly, a2ktik). Support, example, exp,
+test app and app packages are left out.
+
 There is no code: the `_tmp` section keeps the packages taken out of the list,
 with the reason.
