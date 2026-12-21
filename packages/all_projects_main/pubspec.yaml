@@ -698,6 +698,10 @@ dependencies:
     git:
       url: https://github.com/tekartik/firebase_tools.dart
       path: packages/firebase_tools_common
+  tekartik_google_auth:
+    git:
+      url: https://github.com/tekartik/google_auth.dart
+      path: google_auth
   tekartik_google_auth_io:
     git:
       url: https://github.com/tekartik/google_auth.dart
@@ -1277,6 +1281,10 @@ dependencies:
       url: https://github.com/tekartikprj/audio
       path: packages/waveform
   # tekartikprj/bg_removal.dart
+  tekartik_bg_removal:
+    git:
+      url: https://github.com/tekartikprj/bg_removal.dart
+      path: packages/bg_removal
   tekartik_bg_removal_web:
     git:
       url: https://github.com/tekartikprj/bg_removal.dart
@@ -1437,26 +1445,10 @@ _tmp:
     git:
       url: https://github.com/alextekartik/tekartik_web_asset.dart
       path: font/roboto_latin
-  # Its siblings (tekartik_google_auth_io and _test here; _flutter in
-  # all_projects_flutter_main) depend on it by path (../google_auth), which pub
-  # turns into a git dependency at the resolved commit, not at HEAD: listed from
-  # git HEAD, pub get fails (2026-12-21). Resolved through them.
-  tekartik_google_auth:
-    git:
-      url: https://github.com/tekartik/google_auth.dart
-      path: google_auth
   # Dart 2 only (sdk '>=2.0.0 <3.0.0'), pub get fails (2026-12-21).
   tekartik_mdc_asset:
     git:
       url: https://github.com/tekartik/mdc_asset.dart
-  # Its siblings (tekartik_bg_removal_web here; _flutter, _mlkit and _onnx in
-  # all_projects_flutter_main) depend on it by path (../bg_removal), which pub
-  # turns into a git dependency at the resolved commit, not at HEAD: listed from
-  # git HEAD, pub get fails (2026-12-21). Resolved through them.
-  tekartik_bg_removal:
-    git:
-      url: https://github.com/tekartikprj/bg_removal.dart
-      path: packages/bg_removal
   # Not supported anymore
   tekartik_firebase_auth_browser:
     git:
